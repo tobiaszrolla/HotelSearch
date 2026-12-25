@@ -6,7 +6,7 @@ Repozytorium jest **publiczne** (projekt do portfolio).
 
 ## Stan projektu
 
-Repo to na razie szkielet: `docker-compose.yaml` jest pusty, a katalogi zawierają tylko `.gitkeep`. Nie zakładaj, że coś istnieje, dopóki tego nie sprawdzisz.
+Etap 1 gotowy: `scripts/serp-api/google_hotels.py` pobiera oferty i zapisuje surowy JSON do `scripts/serp-api/output/` (ignorowany). Przykładowa odpowiedź do testów: `scripts/serp-api/samples/google_hotels_sample.json`. Klucz w `.env` jako `SERP_API_KEY`. Opis: `docs/google_hotels.md`. Pozostałe części repo to szkielet (`docker-compose.yaml` pusty, katalogi z `.gitkeep`). Nie zakładaj, że coś istnieje, dopóki tego nie sprawdzisz.
 
 Kolejność prac (nie wyprzedzaj etapów bez prośby):
 
@@ -22,9 +22,17 @@ Po ukończeniu etapu zaktualizuj tę sekcję.
 ## Struktura
 
 - `docker-compose.yaml` – wszystkie usługi
+- `docs/` – dokumentacja modułów i historia zmian (indeks w `docs/README.md`)
 - `db/init/` – SQL uruchamiany przez Postgresa tylko przy pustej bazie
 - `n8n/workflow/` – workflow wyeksportowane z n8n (JSON)
 - `scripts/serp-api/` – skrypty Pythona pobierające oferty
+
+## Dokumentacja
+
+- Przed pracą nad modułem przeczytaj `docs/README.md` i plik danego modułu. Opis struktury danych i decyzji jest tam, a nie w kodzie.
+- Po zmianie zachowania, parametrów lub formatu danych zaktualizuj odpowiedni plik w `docs/` i dopisz wpis do jego sekcji „Historia zmian”.
+- Nowy moduł to nowy plik w `docs/` i wiersz w tabeli w `docs/README.md`.
+- W `docs/` obowiązują te same zasady bezpieczeństwa: bez sekretów i danych osobistych.
 
 ## Granice pracy
 

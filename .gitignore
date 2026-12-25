@@ -40,3 +40,6 @@ tmp/
 *.swp
 .DS_Store
 Thumbs.db
+
+# Surowe odpowiedzi SerpApi
+scripts/serp-api/output/

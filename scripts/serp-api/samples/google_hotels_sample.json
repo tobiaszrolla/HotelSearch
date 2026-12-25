@@ -1,0 +1,3372 @@
+{
+  "search_parameters": {
+    "engine": "google_hotels",
+    "q": "Zakopane",
+    "gl": "pl",
+    "hl": "pl",
+    "currency": "PLN",
+    "check_in_date": "2027-01-15",
+    "check_out_date": "2027-01-17",
+    "adults": 2,
+    "children": 0
+  },
+  "search_information": {
+    "total_results": 10429
+  },
+  "brands": [
+    {
+      "id": 80,
+      "name": "Radisson Hotel Group",
+      "children": [
+        {
+          "id": 79,
+          "name": "Radisson Blu"
+        }
+      ]
+    }
+  ],
+  "ads": [
+    {
+      "name": "Halny Pensjonat",
+      "source": "Booking.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiqhbLppO-YAxUvUkgAHWLFO70YACICCAEQCRoCY2U&co=1&ase=2&gclid=EAIaIQobChMIqoWy6aTvmAMVL1JIAB1ixTu9EA0YASABEgKmKfD_BwE&cid=CAASuwHkaB62D7bBicPN5Ni2fXMGEUzYc2ltDojMN1pEfBHEH2rs9vdyIziNmedpJ0ZhueZ7oHnUswDG5olUy9xvW2bnphjIyNxBE2zwS1maU_fVo-nqhjVjsnwumdB7TyCJss5pH7ITin0n40vCleRNagAVGr-cOgs23Iyk88-zBzWmZ3R9ab85Obm9otZS_ZeZgmhdhtp1vjkRN2W58JQobdK2j1N9jOV7Kbjy226eDKaQcYW6SkScKCgINkeU&category=acrcp_v1_48&sig=AOD64_0-yWfiLrxwxJ9YaYhe-VNtTZeDdA&adurl=",
+      "property_token": "CgsI_qO7wPnz2f3BARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=CgsI_qO7wPnz2f3BARAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.297428,
+        "longitude": 19.957642999999997
+      },
+      "hotel_class": 2,
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ZiueEXq0oDr_xpRZycvFiD3jGmmDfXyLLf-D10q4wY9Ypw&s=10",
+      "overall_rating": 4.4,
+      "reviews": 802,
+      "price": "510 zł",
+      "extracted_price": 510,
+      "amenities": [
+        "Pet-friendly",
+        "Free parking",
+        "Parking",
+        "Free Wi-Fi",
+        "Free breakfast"
+      ]
+    },
+    {
+      "name": "Kolejarz Ośrodek Wypoczynkowy CS Natura Tour",
+      "source": "Booking.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiqhbLppO-YAxUvUkgAHWLFO70YACICCAEQDxoCY2U&co=1&ase=2&gclid=EAIaIQobChMIqoWy6aTvmAMVL1JIAB1ixTu9EA0YAiABEgIEtPD_BwE&cid=CAASuwHkaB62D7bBicPN5Ni2fXMGEUzYc2ltDojMN1pEfBHEH2rs9vdyIziNmedpJ0ZhueZ7oHnUswDG5olUy9xvW2bnphjIyNxBE2zwS1maU_fVo-nqhjVjsnwumdB7TyCJss5pH7ITin0n40vCleRNagAVGr-cOgs23Iyk88-zBzWmZ3R9ab85Obm9otZS_ZeZgmhdhtp1vjkRN2W58JQobdK2j1N9jOV7Kbjy226eDKaQcYW6SkScKCgINkeU&category=acrcp_v1_48&sig=AOD64_0RothTcS5aD1v69_iw1NF-QZidIg&adurl=",
+      "property_token": "CgsI5_LuoeegxIfIARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=CgsI5_LuoeegxIfIARAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.299595,
+        "longitude": 19.959780000000002
+      },
+      "hotel_class": 3,
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAQn_0ktR0d9vEWSzLoD7bK7J7VsQUB7TakAOA3ExpgzV67g&s=10",
+      "overall_rating": 4.1,
+      "reviews": 846,
+      "price": "757 zł",
+      "extracted_price": 757,
+      "amenities": [
+        "Pet-friendly",
+        "Parking",
+        "Free Wi-Fi",
+        "Free breakfast"
+      ]
+    },
+    {
+      "name": "Zakopane Stop",
+      "source": "Booking.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiqhbLppO-YAxUvUkgAHWLFO70YACICCAEQAxoCY2U&co=1&ase=2&gclid=EAIaIQobChMIqoWy6aTvmAMVL1JIAB1ixTu9EA0YAyABEgI6bPD_BwE&cid=CAASuwHkaB62D7bBicPN5Ni2fXMGEUzYc2ltDojMN1pEfBHEH2rs9vdyIziNmedpJ0ZhueZ7oHnUswDG5olUy9xvW2bnphjIyNxBE2zwS1maU_fVo-nqhjVjsnwumdB7TyCJss5pH7ITin0n40vCleRNagAVGr-cOgs23Iyk88-zBzWmZ3R9ab85Obm9otZS_ZeZgmhdhtp1vjkRN2W58JQobdK2j1N9jOV7Kbjy226eDKaQcYW6SkScKCgINkeU&category=acrcp_v1_48&sig=AOD64_2Br9ACVal_B-UtzIakbr5FoQODwA&adurl=",
+      "property_token": "CgoI2OCEr46O_t0TEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=CgoI2OCEr46O_t0TEAE&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.306878000000005,
+        "longitude": 19.966131
+      },
+      "hotel_class": 3,
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpVYWABjqgnCKOe-iPVfykk396l9rcEQdfGa3r4J0WDKuMcQ&s=10",
+      "overall_rating": 4.6,
+      "reviews": 237,
+      "price": "354 zł",
+      "extracted_price": 354,
+      "amenities": [
+        "Pet-friendly",
+        "Free parking",
+        "Parking",
+        "Free Wi-Fi"
+      ],
+      "free_cancellation": true
+    },
+    {
+      "name": "Siuchajsko",
+      "source": "Booking.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiqhbLppO-YAxUvUkgAHWLFO70YACICCAEQBxoCY2U&co=1&ase=2&gclid=EAIaIQobChMIqoWy6aTvmAMVL1JIAB1ixTu9EA0YBCABEgKUyvD_BwE&cid=CAASuwHkaB62D7bBicPN5Ni2fXMGEUzYc2ltDojMN1pEfBHEH2rs9vdyIziNmedpJ0ZhueZ7oHnUswDG5olUy9xvW2bnphjIyNxBE2zwS1maU_fVo-nqhjVjsnwumdB7TyCJss5pH7ITin0n40vCleRNagAVGr-cOgs23Iyk88-zBzWmZ3R9ab85Obm9otZS_ZeZgmhdhtp1vjkRN2W58JQobdK2j1N9jOV7Kbjy226eDKaQcYW6SkScKCgINkeU&category=acrcp_v1_48&sig=AOD64_1Vd1SMf4YRdhRjz8njPJnNDui0SQ&adurl=",
+      "property_token": "CgoIn6Xin8K4voJaEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=CgoIn6Xin8K4voJaEAE&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.282832000000006,
+        "longitude": 19.919607
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoYVkSgtO_ImI-6M6XSS8qo46DJEmxU9sg5oUQB9icvzarTw&s=10",
+      "overall_rating": 4.2,
+      "reviews": 4825,
+      "price": "210 zł",
+      "extracted_price": 210,
+      "amenities": [
+        "Pet-friendly",
+        "Parking",
+        "Free Wi-Fi",
+        "Free breakfast"
+      ]
+    },
+    {
+      "name": "Pensjonat u Ani",
+      "source": "Booking.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiqhbLppO-YAxUvUkgAHWLFO70YACICCAEQCxoCY2U&co=1&ase=2&gclid=EAIaIQobChMIqoWy6aTvmAMVL1JIAB1ixTu9EA0YBSABEgL7jvD_BwE&cid=CAASuwHkaB62D7bBicPN5Ni2fXMGEUzYc2ltDojMN1pEfBHEH2rs9vdyIziNmedpJ0ZhueZ7oHnUswDG5olUy9xvW2bnphjIyNxBE2zwS1maU_fVo-nqhjVjsnwumdB7TyCJss5pH7ITin0n40vCleRNagAVGr-cOgs23Iyk88-zBzWmZ3R9ab85Obm9otZS_ZeZgmhdhtp1vjkRN2W58JQobdK2j1N9jOV7Kbjy226eDKaQcYW6SkScKCgINkeU&category=acrcp_v1_48&sig=AOD64_0trGxl61c5IQZ75fyMZLbASVvM4g&adurl=",
+      "property_token": "CgoIluDf0aq0vag9EAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=CgoIluDf0aq0vag9EAE&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.28667,
+        "longitude": 20.004343
+      },
+      "hotel_class": 3,
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-n3J454zm_VPA8cAahaLia5yD4OKe21mmbAYkumQOXuVajA&s=10",
+      "overall_rating": 4.6,
+      "reviews": 384,
+      "price": "446 zł",
+      "extracted_price": 446,
+      "amenities": [
+        "Pet-friendly",
+        "Free parking",
+        "Parking",
+        "Free Wi-Fi",
+        "Free breakfast"
+      ]
+    },
+    {
+      "name": "Pokoje u Koszarka Zakopane",
+      "source": "Booking.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiqhbLppO-YAxUvUkgAHWLFO70YACICCAEQDRoCY2U&co=1&ase=2&gclid=EAIaIQobChMIqoWy6aTvmAMVL1JIAB1ixTu9EA0YBiABEgIIXvD_BwE&cid=CAASuwHkaB62D7bBicPN5Ni2fXMGEUzYc2ltDojMN1pEfBHEH2rs9vdyIziNmedpJ0ZhueZ7oHnUswDG5olUy9xvW2bnphjIyNxBE2zwS1maU_fVo-nqhjVjsnwumdB7TyCJss5pH7ITin0n40vCleRNagAVGr-cOgs23Iyk88-zBzWmZ3R9ab85Obm9otZS_ZeZgmhdhtp1vjkRN2W58JQobdK2j1N9jOV7Kbjy226eDKaQcYW6SkScKCgINkeU&category=acrcp_v1_48&sig=AOD64_2yqwkGqofuyEr9AVT_KF0ZAu-y6Q&adurl=",
+      "property_token": "CgsIxcGuzbXMrYbwARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=CgsIxcGuzbXMrYbwARAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.314164,
+        "longitude": 19.990223
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs9EXyyE7j6e3G_hY5Olhr7FtikQZLY8rflkKRSS0TOfevqA&s=10",
+      "overall_rating": 4.9,
+      "reviews": 73,
+      "price": "285 zł",
+      "extracted_price": 285,
+      "amenities": [
+        "Free parking",
+        "Parking",
+        "Free Wi-Fi"
+      ]
+    },
+    {
+      "name": "Dom Wczasowy GRAŃ",
+      "source": "Booking.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiqhbLppO-YAxUvUkgAHWLFO70YACICCAEQERoCY2U&co=1&ase=2&gclid=EAIaIQobChMIqoWy6aTvmAMVL1JIAB1ixTu9EA0YByABEgKrk_D_BwE&cid=CAASuwHkaB62D7bBicPN5Ni2fXMGEUzYc2ltDojMN1pEfBHEH2rs9vdyIziNmedpJ0ZhueZ7oHnUswDG5olUy9xvW2bnphjIyNxBE2zwS1maU_fVo-nqhjVjsnwumdB7TyCJss5pH7ITin0n40vCleRNagAVGr-cOgs23Iyk88-zBzWmZ3R9ab85Obm9otZS_ZeZgmhdhtp1vjkRN2W58JQobdK2j1N9jOV7Kbjy226eDKaQcYW6SkScKCgINkeU&category=acrcp_v1_48&sig=AOD64_0OGn7zdfRKCDrLpHlWNp79GUadng&adurl=",
+      "property_token": "CgkIorG3p-nW2GMQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=CgkIorG3p-nW2GMQAQ&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.288691,
+        "longitude": 19.965735
+      },
+      "hotel_class": 3,
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw5lNpYDYoQPRgBX9Hn8EhMWyGJDvqUi27_Nfyo_CFF1j9hg&s=10",
+      "overall_rating": 4.7,
+      "reviews": 576,
+      "price": "760 zł",
+      "extracted_price": 760,
+      "amenities": [
+        "Hot tub",
+        "Spa",
+        "Free parking",
+        "Parking",
+        "Free Wi-Fi",
+        "Free breakfast"
+      ],
+      "free_cancellation": true
+    },
+    {
+      "name": "U Zająców. Pokoje Zakopane. Mieszkanie, apartamenty, domek w Zakopanem",
+      "source": "Booking.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiqhbLppO-YAxUvUkgAHWLFO70YACICCAEQARoCY2U&co=1&ase=2&gclid=EAIaIQobChMIqoWy6aTvmAMVL1JIAB1ixTu9EA0YCCABEgJ0NfD_BwE&cid=CAASuwHkaB62D7bBicPN5Ni2fXMGEUzYc2ltDojMN1pEfBHEH2rs9vdyIziNmedpJ0ZhueZ7oHnUswDG5olUy9xvW2bnphjIyNxBE2zwS1maU_fVo-nqhjVjsnwumdB7TyCJss5pH7ITin0n40vCleRNagAVGr-cOgs23Iyk88-zBzWmZ3R9ab85Obm9otZS_ZeZgmhdhtp1vjkRN2W58JQobdK2j1N9jOV7Kbjy226eDKaQcYW6SkScKCgINkeU&category=acrcp_v1_48&sig=AOD64_2t2Afh42jeD2p54mxzlU6IQMOGlQ&adurl=",
+      "property_token": "CgsIxbz84fqc0vaXARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=CgsIxbz84fqc0vaXARAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.28593,
+        "longitude": 19.996641
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnsmhSCkvdwRtrlj0ow9pTfA8DThzI35nfK0UeJ6sxbklidw&s=10",
+      "overall_rating": 4.6,
+      "reviews": 124,
+      "price": "251 zł",
+      "extracted_price": 251,
+      "amenities": [
+        "Free parking",
+        "Parking",
+        "Free Wi-Fi"
+      ]
+    },
+    {
+      "name": "Kazkowa Koliba",
+      "source": "Booking.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiqhbLppO-YAxUvUkgAHWLFO70YACICCAEQBRoCY2U&co=1&ase=2&gclid=EAIaIQobChMIqoWy6aTvmAMVL1JIAB1ixTu9EA0YCSABEgKOPPD_BwE&cid=CAASuwHkaB62D7bBicPN5Ni2fXMGEUzYc2ltDojMN1pEfBHEH2rs9vdyIziNmedpJ0ZhueZ7oHnUswDG5olUy9xvW2bnphjIyNxBE2zwS1maU_fVo-nqhjVjsnwumdB7TyCJss5pH7ITin0n40vCleRNagAVGr-cOgs23Iyk88-zBzWmZ3R9ab85Obm9otZS_ZeZgmhdhtp1vjkRN2W58JQobdK2j1N9jOV7Kbjy226eDKaQcYW6SkScKCgINkeU&category=acrcp_v1_48&sig=AOD64_09A1weaJWFwIdn1e_PP_bnAdWfjQ&adurl=",
+      "property_token": "CgsIkMet0qSg9-DMARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=CgsIkMet0qSg9-DMARAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.294844999999995,
+        "longitude": 19.986152999999998
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSif5f2Y1XbgsHVDT_ENoqsXauHlMoiWtjoSnuOgjZeBE-mog&s=10",
+      "overall_rating": 4.5,
+      "reviews": 131,
+      "price": "243 zł",
+      "extracted_price": 243,
+      "amenities": [
+        "Free Wi-Fi"
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "type": "hotel",
+      "name": "Kwatera Górska 903 m.n.p.m. Zakopane",
+      "link": "http://www.kwateragorska.pl/",
+      "property_token": "ChoIkvbYko7W6PiXARoNL2cvMTFya2Y2d2ZnXxAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChoIkvbYko7W6PiXARoNL2cvMTFya2Y2d2ZnXxAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.2906145,
+        "longitude": 19.9758071
+      },
+      "check_in_time": "15:00",
+      "rate_per_night": {
+        "display_price": "329 zł",
+        "extracted_display_price": 329,
+        "lowest": "329 zł",
+        "extracted_lowest": 329
+      },
+      "total_rate": {
+        "display_price": "658 zł",
+        "extracted_display_price": 658,
+        "lowest": "658 zł",
+        "extracted_lowest": 658
+      },
+      "nearby_places": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Zakopane Pardałówka 1",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "6 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 44 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "2 godz. 58 min"
+            }
+          ]
+        },
+        {
+          "name": "REGINA RESTAURACJA",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "10 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPkygPPAB5LJo-iu0CnGhTNydunhsnKsaHyyZURhcICa-hQM0zv3K6D7S84yIx02lDjZmUJR3ucEpdNHxqgPYdtEtCw37RF2a7Xvys1mDXrt1Ldd0wJmXchfcbrM7HNV8PFXRb=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPkygPPAB5LJo-iu0CnGhTNydunhsnKsaHyyZURhcICa-hQM0zv3K6D7S84yIx02lDjZmUJR3ucEpdNHxqgPYdtEtCw37RF2a7Xvys1mDXrt1Ldd0wJmXchfcbrM7HNV8PFXRb=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjl4veoppNmrXrvQcs8j9IEszWyJkMkk5jrdO10pNA0lkIdU3go_3K3XW9udGoEQRBY8siTNbjGIDpSp0FqGSsO4kZcmIy4FyCreMcJY-ufvwAAvHjHddBh1olT6AVZKJcQX0aZ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjl4veoppNmrXrvQcs8j9IEszWyJkMkk5jrdO10pNA0lkIdU3go_3K3XW9udGoEQRBY8siTNbjGIDpSp0FqGSsO4kZcmIy4FyCreMcJY-ufvwAAvHjHddBh1olT6AVZKJcQX0aZ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whtc3MdLHH-atIiasbqw4J6v702KKj-mIYCJDPRh3JW6I9J9uSDsxPcGwiExsQqGMGW_fhHHVT9w4nBnaBXdi58Q5086zUBcv082YRzoVDVfQRYYwlE80QnpYLqtKDg3w32_5qb=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whtc3MdLHH-atIiasbqw4J6v702KKj-mIYCJDPRh3JW6I9J9uSDsxPcGwiExsQqGMGW_fhHHVT9w4nBnaBXdi58Q5086zUBcv082YRzoVDVfQRYYwlE80QnpYLqtKDg3w32_5qb=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3Ea9adMPOJwdsjBw72qothHQ7OBj6W9D2fBbY0XCFKVh3xFDi-StFNNgj6aCHAtL40wGNkiPPDhTkWT2RmbAtUMsquTiY1nyJjmG5hi87Ip00gD_0lC55R5j3KkRQWgW16EqT4w=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3Ea9adMPOJwdsjBw72qothHQ7OBj6W9D2fBbY0XCFKVh3xFDi-StFNNgj6aCHAtL40wGNkiPPDhTkWT2RmbAtUMsquTiY1nyJjmG5hi87Ip00gD_0lC55R5j3KkRQWgW16EqT4w=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0mzb7N3fDBfhQq68gIgsE9G4MjkclSbXN6A1WZQeqKhtuEGT2zAmAUKowIKjzrIs4Kxe8GnCpW1Q48mD3S_Bdr6dF1i_qQX8AnStyyIshowD52X_TihlmJvUEUHh3SoMhNEE=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0mzb7N3fDBfhQq68gIgsE9G4MjkclSbXN6A1WZQeqKhtuEGT2zAmAUKowIKjzrIs4Kxe8GnCpW1Q48mD3S_Bdr6dF1i_qQX8AnStyyIshowD52X_TihlmJvUEUHh3SoMhNEE=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi3Rm1IXOQnWO8u8buVnm01kHIrGD4fBAT-vx0xa7wsUgndilsBbxYChG4lBZ_ZfjoMYCrzRrVEu1CHp3gMH4ezGSOJAOrqD9wlo0SFqpnUwmPCLHrs4CHVAFFI5i2ZxeHwmpoO=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi3Rm1IXOQnWO8u8buVnm01kHIrGD4fBAT-vx0xa7wsUgndilsBbxYChG4lBZ_ZfjoMYCrzRrVEu1CHp3gMH4ezGSOJAOrqD9wlo0SFqpnUwmPCLHrs4CHVAFFI5i2ZxeHwmpoO=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WidJvQuWvzsWRLoGICm6_kMQ8BxLR2Y6PEwsZ5-sSTdiWKQBCNGRAjsqVRD-oe_ocuqWzzPg3BGSWcYlQ9q8iTz4-bGG3uuMnIWBGHc95YvJ9LNiwdV4fOfX-5n8ACkCqCEGNUd=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WidJvQuWvzsWRLoGICm6_kMQ8BxLR2Y6PEwsZ5-sSTdiWKQBCNGRAjsqVRD-oe_ocuqWzzPg3BGSWcYlQ9q8iTz4-bGG3uuMnIWBGHc95YvJ9LNiwdV4fOfX-5n8ACkCqCEGNUd=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjlC-AebY6xUY5U79ihkBGLHEcpHuRf9Hq4lAnvkQ5ZkjzHY069_1DvZF88vTUjdjZAXK5P-FsTgIDS3GYRLrjChIb838dfdp9sS6OTn1T-j2J3DzBSvkdFTy-2YflV2w9pGhXWwA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjlC-AebY6xUY5U79ihkBGLHEcpHuRf9Hq4lAnvkQ5ZkjzHY069_1DvZF88vTUjdjZAXK5P-FsTgIDS3GYRLrjChIb838dfdp9sS6OTn1T-j2J3DzBSvkdFTy-2YflV2w9pGhXWwA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wie8UF3cNKI-L4akp-JQ29R1ITrTFaPpNUAZzcd8s-S2F-1BuNQK_DydXMr8_Th7gOObXDv-8ml1uDjuADJeGGg2AbPtWQ_k9r2v2xgp7l6l0XvGxN2MGJESg5EgURFW3vzWmhv=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wie8UF3cNKI-L4akp-JQ29R1ITrTFaPpNUAZzcd8s-S2F-1BuNQK_DydXMr8_Th7gOObXDv-8ml1uDjuADJeGGg2AbPtWQ_k9r2v2xgp7l6l0XvGxN2MGJESg5EgURFW3vzWmhv=s10000"
+        }
+      ],
+      "overall_rating": 4.9,
+      "reviews": 68,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 60
+        },
+        {
+          "stars": 4,
+          "count": 8
+        },
+        {
+          "stars": 3,
+          "count": 0
+        },
+        {
+          "stars": 2,
+          "count": 0
+        },
+        {
+          "stars": 1,
+          "count": 0
+        }
+      ],
+      "location_rating": 4.9,
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIkvbYko7W6PiXARoNL2cvMTFya2Y2d2ZnXxAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIkvbYko7W6PiXARoNL2cvMTFya2Y2d2ZnXxAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Zakopane Noclegi Willa Danuśka",
+      "description": "Przytulne pokoje w skromnym pensjonacie z ogrodem, wspólnym aneksem kuchennym i tarasem.",
+      "link": "https://www.danuska.pl/",
+      "property_token": "ChgIwMiDv62d_NnPARoLL2cvMXZkNzAxa3YQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChgIwMiDv62d_NnPARoLL2cvMXZkNzAxa3YQAQ&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.319536199999995,
+        "longitude": 19.9944228
+      },
+      "check_in_time": "14:00",
+      "check_out_time": "10:00",
+      "rate_per_night": {
+        "display_price": "291 zł",
+        "extracted_display_price": 291,
+        "lowest": "291 zł",
+        "extracted_lowest": 291
+      },
+      "total_rate": {
+        "display_price": "582 zł",
+        "extracted_display_price": 582,
+        "lowest": "582 zł",
+        "extracted_lowest": 582
+      },
+      "nearby_places": [
+        {
+          "name": "Kasprowy Wierch",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "10 min"
+            }
+          ]
+        },
+        {
+          "name": "Poronin Frączkówka",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 38 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "2 godz. 35 min"
+            }
+          ]
+        },
+        {
+          "name": "Karcma Muzykancko",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgnBDv_f89GP1Bjn9mx5ELtysRMRxroE-iL9Aw0BhhH1se-vLSUfamRtUtKHHY53jbuQb5qJ64SU8MlDcXunOJ63b6K7dZCl_dxhRCyrx1xa_hJ5HRdsl5Hdxt_7g-9O3tyHdmD=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgnBDv_f89GP1Bjn9mx5ELtysRMRxroE-iL9Aw0BhhH1se-vLSUfamRtUtKHHY53jbuQb5qJ64SU8MlDcXunOJ63b6K7dZCl_dxhRCyrx1xa_hJ5HRdsl5Hdxt_7g-9O3tyHdmD=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh2JwbKaKPTQRbCP8lw5m43oNC0Od27Os670FXzMfX_FwMAUd4iQDaZH9qMTp4g9464bSHqz7k0SESdyhf08_RahTItI1HEFdSYOlSeYqTGU3DLsbHfpM5JBtaIeHblrFQJgJ0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh2JwbKaKPTQRbCP8lw5m43oNC0Od27Os670FXzMfX_FwMAUd4iQDaZH9qMTp4g9464bSHqz7k0SESdyhf08_RahTItI1HEFdSYOlSeYqTGU3DLsbHfpM5JBtaIeHblrFQJgJ0=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg9uj8leTTsEaslITOncUapuGCm1cHa3QHqSypqDCm7MhdK7CHUYisoqP0dNkh4fTJGrnCwJbYjrlMiv4P2tVkZTEWYhYD_gjrC56bjdS0ci8flGbVU6jyYVlJIVgV8tZwjKs-jhaSy8OCZ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg9uj8leTTsEaslITOncUapuGCm1cHa3QHqSypqDCm7MhdK7CHUYisoqP0dNkh4fTJGrnCwJbYjrlMiv4P2tVkZTEWYhYD_gjrC56bjdS0ci8flGbVU6jyYVlJIVgV8tZwjKs-jhaSy8OCZ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WicBK9Q0qvf42Wg7XN4ftemiV87SaH9g-SyZSYuGumjwRlxaNJ5wcHcCTrdyy30w3FuVCnQdCy9qFpfyB-slYFQLcS45LCJQ_efBBbFnXxeMgBz_xu1ctNmEjqw_zobk2btK8c=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WicBK9Q0qvf42Wg7XN4ftemiV87SaH9g-SyZSYuGumjwRlxaNJ5wcHcCTrdyy30w3FuVCnQdCy9qFpfyB-slYFQLcS45LCJQ_efBBbFnXxeMgBz_xu1ctNmEjqw_zobk2btK8c=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-SYT9v2_XU3S-ulRV4nwRSIUkN69GIOVO6kc3gmInwWCUWTtyUfbyaZvfn4fhKFLgooFNxiIH4o9cWcDRO5Nfiv_5qK3uWw3Gif1LMnUbsUlVoiyHICoUgUXHNMfnheOZF9aV=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-SYT9v2_XU3S-ulRV4nwRSIUkN69GIOVO6kc3gmInwWCUWTtyUfbyaZvfn4fhKFLgooFNxiIH4o9cWcDRO5Nfiv_5qK3uWw3Gif1LMnUbsUlVoiyHICoUgUXHNMfnheOZF9aV=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJXZqQXRGpzdZOJnsPS93_EQi9uVczJ1xfak36CSa6l-CtGlYQZzSS-rUD_i05Uue8J9LwYgUZJ7G9YvTImVghD9nR_Q-ho64iRGkNXvAHFlKq9ixcVf6AfJfy3lMpea5SxmbSPQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJXZqQXRGpzdZOJnsPS93_EQi9uVczJ1xfak36CSa6l-CtGlYQZzSS-rUD_i05Uue8J9LwYgUZJ7G9YvTImVghD9nR_Q-ho64iRGkNXvAHFlKq9ixcVf6AfJfy3lMpea5SxmbSPQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjHLxxUd7nAsOdZyBR2vqlGYT9ES5Nt_BzN8JMT9AY64IFDg3-ZcX_sVLHyrWIYPhWD5PbGB9wHj4Kki81fqsv-kefkPA_sd3rjdA_3h9emID6nUmJpwh6ghrU0sSNYMBevbS4=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjHLxxUd7nAsOdZyBR2vqlGYT9ES5Nt_BzN8JMT9AY64IFDg3-ZcX_sVLHyrWIYPhWD5PbGB9wHj4Kki81fqsv-kefkPA_sd3rjdA_3h9emID6nUmJpwh6ghrU0sSNYMBevbS4=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WifLT-zilZl4DbDe2VcByTRS5PYGwgcuDemEQAutTKTGETp6TZNEBs_ebozeQ1tA5Xlxvb_SaAovSidfyXWhN2yH2RsVl_Ihk0Do-ixbN4AGtq9h2eroqoJUNvlIBK9ztP44TvW=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WifLT-zilZl4DbDe2VcByTRS5PYGwgcuDemEQAutTKTGETp6TZNEBs_ebozeQ1tA5Xlxvb_SaAovSidfyXWhN2yH2RsVl_Ihk0Do-ixbN4AGtq9h2eroqoJUNvlIBK9ztP44TvW=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjcqCkTHlV8O0FYAd0PCHNIjbdWtyp8T96gFRi2Z4g-VnCwHef57YMdM_HO1lRt7ure8pRR43jV39RpHX2GEMKinWO6zshHXDosezFzVsrfkv5bQJ1MGCjjPNUukHF5E8Usr3e_1Q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjcqCkTHlV8O0FYAd0PCHNIjbdWtyp8T96gFRi2Z4g-VnCwHef57YMdM_HO1lRt7ure8pRR43jV39RpHX2GEMKinWO6zshHXDosezFzVsrfkv5bQJ1MGCjjPNUukHF5E8Usr3e_1Q=s10000"
+        }
+      ],
+      "overall_rating": 4.6,
+      "reviews": 362,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 275
+        },
+        {
+          "stars": 4,
+          "count": 48
+        },
+        {
+          "stars": 3,
+          "count": 20
+        },
+        {
+          "stars": 2,
+          "count": 5
+        },
+        {
+          "stars": 1,
+          "count": 14
+        }
+      ],
+      "location_rating": 4.5,
+      "amenities": [
+        "Free breakfast",
+        "Free Wi-Fi",
+        "Free parking",
+        "Kid-friendly"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgIwMiDv62d_NnPARoLL2cvMXZkNzAxa3YQAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgIwMiDv62d_NnPARoLL2cvMXZkNzAxa3YQAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "Góralskie Kąciki Pokoje i Apartamenty Zakopane",
+      "link": "http://www.goralskiekaciki.pl/",
+      "property_token": "ChkIr_SA0JatjrYXGg0vZy8xMWg1cTU4Z3ZkEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChkIr_SA0JatjrYXGg0vZy8xMWg1cTU4Z3ZkEAE&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.316617,
+        "longitude": 19.992883
+      },
+      "check_in_time": "16:00",
+      "check_out_time": "10:00",
+      "rate_per_night": {
+        "display_price": "229 zł",
+        "extracted_display_price": 229,
+        "lowest": "229 zł",
+        "extracted_lowest": 229
+      },
+      "total_rate": {
+        "display_price": "457 zł",
+        "extracted_display_price": 457,
+        "lowest": "457 zł",
+        "extracted_lowest": 457
+      },
+      "nearby_places": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "10 min"
+            }
+          ]
+        },
+        {
+          "name": "Olcza Stachonie",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 38 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "2 godz. 37 min"
+            }
+          ]
+        },
+        {
+          "name": "Catering Domowo",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "6 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXnucSDTTjOEpsDW9vHcbh8tCFqj0hndIVX_gYSEE5Dq2ldWOM8GVbBiBufUB4LlaACqBZjOkOENQiDpIqUdkjCfoc6gN4VktIx9xW2UUrD8mmzsPdMgkEGKDaHsDhLXgJ70iGHEwvK4QH=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXnucSDTTjOEpsDW9vHcbh8tCFqj0hndIVX_gYSEE5Dq2ldWOM8GVbBiBufUB4LlaACqBZjOkOENQiDpIqUdkjCfoc6gN4VktIx9xW2UUrD8mmzsPdMgkEGKDaHsDhLXgJ70iGHEwvK4QH=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjEdyldth0C_nFaf7nKv7oizAkQ0SOlRSq3obUBmBhbBUYQY2y7YbvJwhe7cQtGsuER_VmEDCxOCuIEqL-p6kASC0Qh0srpGKpoSuZbxrOhRVF5SAxDt4133zBf4Z2_msdOEnMtECRZXQ2T=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjEdyldth0C_nFaf7nKv7oizAkQ0SOlRSq3obUBmBhbBUYQY2y7YbvJwhe7cQtGsuER_VmEDCxOCuIEqL-p6kASC0Qh0srpGKpoSuZbxrOhRVF5SAxDt4133zBf4Z2_msdOEnMtECRZXQ2T=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjLacxeyLpj2nzymNSB0Qm2D23WAVdJ3CLPfmSOjLYNtCf70g2JBMtwV6GXTSQUSNI_wL69SoyuHKSFeAerQfFAIQ5pqvMn4-HVJ10iYmD7h7eXYCSWRq-acGgJRR9lj6M09JnBR0GCRBk=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjLacxeyLpj2nzymNSB0Qm2D23WAVdJ3CLPfmSOjLYNtCf70g2JBMtwV6GXTSQUSNI_wL69SoyuHKSFeAerQfFAIQ5pqvMn4-HVJ10iYmD7h7eXYCSWRq-acGgJRR9lj6M09JnBR0GCRBk=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjP06hnxTQDVvb3-SEKdSXUVx0QNhHN2M-EpeXsngR6IaqyokJAamkotc-nZBUgbAGmoupfLlsfpgRLYfoxgsFZH6rZcQZZXjr7cODeKEeX-5Aj67RtmzNp-BoMQ59gz_j-V8gEQOAvqndu=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjP06hnxTQDVvb3-SEKdSXUVx0QNhHN2M-EpeXsngR6IaqyokJAamkotc-nZBUgbAGmoupfLlsfpgRLYfoxgsFZH6rZcQZZXjr7cODeKEeX-5Aj67RtmzNp-BoMQ59gz_j-V8gEQOAvqndu=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSMLP7kCInJpPbF04rdU6QIJgQJRjVb_n9rm47EER1pX3adkrt0ABZMB-XfIH1Tb5CgCEHOboDfLEPEx8nTELn5qXPqRPro43-lqyZcFW2GNom8F8pLKh_-hpF5_ts6JInY_VOMk2bLGkE=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSMLP7kCInJpPbF04rdU6QIJgQJRjVb_n9rm47EER1pX3adkrt0ABZMB-XfIH1Tb5CgCEHOboDfLEPEx8nTELn5qXPqRPro43-lqyZcFW2GNom8F8pLKh_-hpF5_ts6JInY_VOMk2bLGkE=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhnWTT-KX_qCcRCTrgVwDY3lSWbPcCyaYkHNbFmuRUMnegrHvnCvLORgTpbcbONFv9izIScnnHqZ90kk2p_FJukx_XeldMz-FbP5VzsKOpnhgiBxoS4kBKk9KwR6yMW286Jz_e6GlmpsnHd=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhnWTT-KX_qCcRCTrgVwDY3lSWbPcCyaYkHNbFmuRUMnegrHvnCvLORgTpbcbONFv9izIScnnHqZ90kk2p_FJukx_XeldMz-FbP5VzsKOpnhgiBxoS4kBKk9KwR6yMW286Jz_e6GlmpsnHd=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whpmdxto4F3zgx8Ywd6B3wOJwgq1AXwoQ-sb5UzaDLE7v19t9JDC2V3GORlyL150L5s6oGKeHrIWn-N9gYNdDJYNU92-lMn58W6ySGel0fQcpIhuaGmxy0TBHpMHjRPLa4CIw0xqvcMWxQr=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whpmdxto4F3zgx8Ywd6B3wOJwgq1AXwoQ-sb5UzaDLE7v19t9JDC2V3GORlyL150L5s6oGKeHrIWn-N9gYNdDJYNU92-lMn58W6ySGel0fQcpIhuaGmxy0TBHpMHjRPLa4CIw0xqvcMWxQr=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPS8MisL7D5Y46zIXmTdpzjoxIV_aAL_YsoBEDHeemnQ8aK5bt5g4Wg0peveRnhkIDdH3L7G9bjhC9t4R1kuN-WAufKwTODUrKVcnoS2BWmDP9vZbJv7ypKKRATbJyKrt0YnLM93gGYEU=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPS8MisL7D5Y46zIXmTdpzjoxIV_aAL_YsoBEDHeemnQ8aK5bt5g4Wg0peveRnhkIDdH3L7G9bjhC9t4R1kuN-WAufKwTODUrKVcnoS2BWmDP9vZbJv7ypKKRATbJyKrt0YnLM93gGYEU=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgAqHxWflsNIfE60jAKM6MGsGwBJJUeTqwq-JPrk8Ep9Gj8LyPOIzZw9Ni-bIahNkm2X8m_FrBXwP1e6JKYuGx5M7a9rpKLwA3QYRX5Hzm-MveeXAkPH79bPrLx90jVD1E0Za7IF_ZbW87P=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgAqHxWflsNIfE60jAKM6MGsGwBJJUeTqwq-JPrk8Ep9Gj8LyPOIzZw9Ni-bIahNkm2X8m_FrBXwP1e6JKYuGx5M7a9rpKLwA3QYRX5Hzm-MveeXAkPH79bPrLx90jVD1E0Za7IF_ZbW87P=s10000"
+        }
+      ],
+      "overall_rating": 4.9,
+      "reviews": 83,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 80
+        },
+        {
+          "stars": 4,
+          "count": 1
+        },
+        {
+          "stars": 3,
+          "count": 0
+        },
+        {
+          "stars": 2,
+          "count": 0
+        },
+        {
+          "stars": 1,
+          "count": 2
+        }
+      ],
+      "location_rating": 4.2,
+      "amenities": [
+        "Free Wi-Fi",
+        "Free parking",
+        "Hot tub",
+        "Spa",
+        "Kitchen in some rooms",
+        "Kid-friendly"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIr_SA0JatjrYXGg0vZy8xMWg1cTU4Z3ZkEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIr_SA0JatjrYXGg0vZy8xMWg1cTU4Z3ZkEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Pensjonat u Ani",
+      "description": "Zaciszny pensjonat ze śniadaniem i parkingiem w cenie oraz sauną, jacuzzi i kawiarnią z barem.",
+      "link": "http://u-ani.com/",
+      "property_token": "ChcIluDf0aq0vag9GgsvZy8xdnA2eXk1dhAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChcIluDf0aq0vag9GgsvZy8xdnA2eXk1dhAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.2866701,
+        "longitude": 20.004343499999997
+      },
+      "check_in_time": "16:00",
+      "check_out_time": "10:30",
+      "rate_per_night": {
+        "display_price": "293 zł",
+        "extracted_display_price": 293,
+        "lowest": "293 zł",
+        "extracted_lowest": 293
+      },
+      "total_rate": {
+        "display_price": "586 zł",
+        "extracted_display_price": 586,
+        "lowest": "586 zł",
+        "extracted_lowest": 586
+      },
+      "nearby_places": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "8 min"
+            }
+          ]
+        },
+        {
+          "name": "Chłabówka Górna",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "6 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 48 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "3 godz. 19 min"
+            }
+          ]
+        },
+        {
+          "name": "Marzanna i Ryszard Bubka",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "4 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "Hotel 3-gwiazdkowy",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiwJOXRakXZ2KrY9LoCdLgkp63lAO4JBxW1PzbD0J0zN3eZOyVJXTZ9EYodGxVAMtQ6PS_jRExe5KFK001hWuJGDkSBGE3W8ezL4ha7ju7szqIP7ZUhP7KlLIL9O8PNBfGr-TEw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiwJOXRakXZ2KrY9LoCdLgkp63lAO4JBxW1PzbD0J0zN3eZOyVJXTZ9EYodGxVAMtQ6PS_jRExe5KFK001hWuJGDkSBGE3W8ezL4ha7ju7szqIP7ZUhP7KlLIL9O8PNBfGr-TEw=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgkZR2KOFqhDKq-7ZejCfRaXsDuV6abUU6jDxIu6IYJpomWZGQj6kc_37A0Lmgq5x3V1dhuYgjVFPJ-tePvop6bH_EGMo6XBU-B_gAXT1tjHYpz6ynUOysI4yjdweg5DM7KkIM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgkZR2KOFqhDKq-7ZejCfRaXsDuV6abUU6jDxIu6IYJpomWZGQj6kc_37A0Lmgq5x3V1dhuYgjVFPJ-tePvop6bH_EGMo6XBU-B_gAXT1tjHYpz6ynUOysI4yjdweg5DM7KkIM=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAsR_PuczqCnNXb8vM8uYlyS-fCLfXOvZvwOWmb-b5uj_sHyztK296WV-G0PU5rjvQThZG9TdyrxxQ7MhGdd1TcBgdjrzt2Ec9UkhD8F3pcaPktuxTyab2HNzhO012aN6Cnvm3_ufP4HHGkuDAFtqdkvXcg_JdIer0d_RI-DffbrWzkQhaTQvI=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/79/797234/797234a_hb_a_008.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiYTonhUmR_jJWFURtZtUU8wY_ke0Eg8W6UGkvLZBvjnbPXQzNusn8PZNKgqo8OySKeRjTjoTjJuZVGj5mPoe_fZNfuOd02hNp-4u1aaJ-9UjNesiHGf3-hfbwbCxk6qFQtHnYW=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiYTonhUmR_jJWFURtZtUU8wY_ke0Eg8W6UGkvLZBvjnbPXQzNusn8PZNKgqo8OySKeRjTjoTjJuZVGj5mPoe_fZNfuOd02hNp-4u1aaJ-9UjNesiHGf3-hfbwbCxk6qFQtHnYW=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAHRlFlhrn_9Lxs37EqswgiaLbRSAb0ntGAi7razxcHLtCX_4o0xlhcYZsZnWiqc_qBmkDVhCm10cyediwA7lwkkz6nvw44jXzCcmtPp19Ul7hCJNwMjeMkGUiwkrVB3XP8TwYVUmQxzly5J_oXRWui_r3QRK0d4dpc2OePa2RSF1-S0HFXd4zj=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/79/797234/797234a_hb_r_003.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgzyzw3IQCtVk1Zkbn0_MadpcZMsgZSdHludeFnmpOkaxWP9ubr8tNESuJMJ8MDcndHI_si6wCEq205NQnPIz_haEu1qs68Vg5UT17nSyGHGOgGHoH6GU8ORTkJOxf2SkYi4a6Z=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgzyzw3IQCtVk1Zkbn0_MadpcZMsgZSdHludeFnmpOkaxWP9ubr8tNESuJMJ8MDcndHI_si6wCEq205NQnPIz_haEu1qs68Vg5UT17nSyGHGOgGHoH6GU8ORTkJOxf2SkYi4a6Z=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WitgvKMrjKsa_4Kk-JUhYc2sJcg8_UZoGpw9CpB53CjpN8HbkPFH5cGUnBPC3gy9JDAxaGGLr36JGmnMS-wLV6VhDFac_dKdoTNfuMX7gYJUQhsBdvQAFQR9MvP0mBP6HHqCd3f=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WitgvKMrjKsa_4Kk-JUhYc2sJcg8_UZoGpw9CpB53CjpN8HbkPFH5cGUnBPC3gy9JDAxaGGLr36JGmnMS-wLV6VhDFac_dKdoTNfuMX7gYJUQhsBdvQAFQR9MvP0mBP6HHqCd3f=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABF_Z7G9marH5PQezxkMPcmSgoX8X0BFMwosT43--BH89BOroQhGZJSXKrJqzaZN8iS9rNaJDolk4oREfXRnH9jru4bKZI8VMn3zdd0pxHFzTQRCHkOkDQvdGD24Qbi6rogqo2jBMGFmZxviz3ANdhChOBNgNnA6QAJpaolP3U2L1Fc1PEQTPFG=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/79/797234/797234a_hb_f_005.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg24qIchwDSsiK2W-z4s2CUNCQUGp--s6OsFHNfeMxlKYpd3-IACckrfZTgA5xHknPEQNJYPqWByotiV2nuWwgal75F8JV5Q5jEjeQsdK3WaSzHLhSksHo5fktWvCEf0s5hGehF=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg24qIchwDSsiK2W-z4s2CUNCQUGp--s6OsFHNfeMxlKYpd3-IACckrfZTgA5xHknPEQNJYPqWByotiV2nuWwgal75F8JV5Q5jEjeQsdK3WaSzHLhSksHo5fktWvCEf0s5hGehF=s10000"
+        }
+      ],
+      "overall_rating": 4.6,
+      "reviews": 384,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 308
+        },
+        {
+          "stars": 4,
+          "count": 38
+        },
+        {
+          "stars": 3,
+          "count": 11
+        },
+        {
+          "stars": 2,
+          "count": 10
+        },
+        {
+          "stars": 1,
+          "count": 17
+        }
+      ],
+      "location_rating": 3.8,
+      "reviews_breakdown": [
+        {
+          "name": "Śniadanie",
+          "description": "Breakfast",
+          "total_mentioned": 8,
+          "positive": 7,
+          "negative": 1,
+          "neutral": 0,
+          "category_token": "qrj6yHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCcOqo7PyMhNTEvMyUwH8mA6Z",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qrj6yHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCcOqo7PyMhNTEvMyUwH8mA6Z&engine=google_hotels_reviews&hl=en&property_token=ChcIluDf0aq0vag9GgsvZy8xdnA2eXk1dhAB"
+        },
+        {
+          "name": "Łazienka",
+          "description": "Bathroom and toiletries",
+          "total_mentioned": 6,
+          "positive": 3,
+          "negative": 3,
+          "neutral": 0,
+          "category_token": "KNjJGHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxw8qjjYlVmal52YkA0vMTlw",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=KNjJGHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxw8qjjYlVmal52YkA0vMTlw&engine=google_hotels_reviews&hl=en&property_token=ChcIluDf0aq0vag9GgsvZy8xdnA2eXk1dhAB"
+        },
+        {
+          "name": "Czystość",
+          "description": "Cleanliness",
+          "total_mentioned": 7,
+          "positive": 5,
+          "negative": 2,
+          "neutral": 0,
+          "category_token": "PCOrinica1yRnFiSmp5fVDl5tXNOamJeTmZeanExwyrnqsrikvyjs4-0AwAZNxAY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=PCOrinica1yRnFiSmp5fVDl5tXNOamJeTmZeanExwyrnqsrikvyjs4-0AwAZNxAY&engine=google_hotels_reviews&hl=en&property_token=ChcIluDf0aq0vag9GgsvZy8xdnA2eXk1dhAB"
+        },
+        {
+          "name": "Obiekt",
+          "description": "Property",
+          "total_mentioned": 9,
+          "positive": 7,
+          "negative": 2,
+          "neutral": 0,
+          "category_token": "DVMSQ3ica1yRnFiSmp5fVDl5RUBRfkFqUUklwzL_pMzU7BIAtwYMLA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DVMSQ3ica1yRnFiSmp5fVDl5RUBRfkFqUUklwzL_pMzU7BIAtwYMLA&engine=google_hotels_reviews&hl=en&property_token=ChcIluDf0aq0vag9GgsvZy8xdnA2eXk1dhAB"
+        },
+        {
+          "name": "Restauracje",
+          "description": "Food and Beverage",
+          "total_mentioned": 6,
+          "positive": 4,
+          "negative": 2,
+          "neutral": 0,
+          "category_token": "6TON1Hica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqw-qg1OKSxNKixOSsVAB50xEM",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=6TON1Hica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqw-qg1OKSxNKixOSsVAB50xEM&engine=google_hotels_reviews&hl=en&property_token=ChcIluDf0aq0vag9GgsvZy8xdnA2eXk1dhAB"
+        },
+        {
+          "name": "Lokalizacja",
+          "description": "Location",
+          "total_mentioned": 6,
+          "positive": 3,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "1BaKdnica1yRnFiSmp5fVDl5hU8-kJ2Zn8ew2ic_OzEnsyoxOSsRAPeCDgw",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=1BaKdnica1yRnFiSmp5fVDl5hU8-kJ2Zn8ew2ic_OzEnsyoxOSsRAPeCDgw&engine=google_hotels_reviews&hl=en&property_token=ChcIluDf0aq0vag9GgsvZy8xdnA2eXk1dhAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Free parking",
+        "Pet-friendly",
+        "Bar",
+        "Restaurant",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcIluDf0aq0vag9GgsvZy8xdnA2eXk1dhAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcIluDf0aq0vag9GgsvZy8xdnA2eXk1dhAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Willa Ornak - Noclegi w centrum Zakopanego",
+      "description": "Pokoje i apartamenty o prostym wystroju w zacisznym ośrodku z ogrodem i parkingiem w cenie.",
+      "link": "http://www.willaornak.pl/",
+      "property_token": "ChkI8peFkuuCvLQbGg0vZy8xMWR4YjF2YjgyEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChkI8peFkuuCvLQbGg0vZy8xMWR4YjF2YjgyEAE&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.2901001,
+        "longitude": 19.960981399999998
+      },
+      "check_in_time": "15:00",
+      "rate_per_night": {
+        "display_price": "204 zł",
+        "extracted_display_price": 204,
+        "lowest": "204 zł",
+        "extracted_lowest": 204
+      },
+      "total_rate": {
+        "display_price": "408 zł",
+        "extracted_display_price": 408,
+        "lowest": "408 zł",
+        "extracted_lowest": 408
+      },
+      "nearby_places": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Tetmajera Muzeum K.Makuszyński",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 47 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "2 godz. 50 min"
+            }
+          ]
+        },
+        {
+          "name": "Harnasiowa Chata",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "Hotel 3-gwiazdkowy",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRACQ9Idj7aLKZE2m7EgxNMMhfqOwv0KC1THy2CW6n6LcW74dEmB7mOgz8fM_qSDrqLoLjPmtZfMxlAWKuHd2hB0V555PlzE-W0txyROUVbQ_g43eDb1V0SKlrb4Afa7lAIqgg0k1iGc1yeKCnHwI9Xw-r5cB6zRQkHqJYMqLcKQsOsWm2fPydKlfGA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/01/53/015345a2902f1010467ee7ca5879737f50d53248.jpeg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi3FtQnch2ezX7F5UjNjRRTsH2gm5p6p5CzEmjSinpFVUOz2IAvFm69NGvCg2bfSRldwFjDwvJv7xY0yclgeueRqAM3czZs3K4bZArXMxO4aLgcL-hCnCIhSgfDEgEbrbyS3NrkdivCSCI=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi3FtQnch2ezX7F5UjNjRRTsH2gm5p6p5CzEmjSinpFVUOz2IAvFm69NGvCg2bfSRldwFjDwvJv7xY0yclgeueRqAM3czZs3K4bZArXMxO4aLgcL-hCnCIhSgfDEgEbrbyS3NrkdivCSCI=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgE6dbr_LvgLfKfBPAcGRwnxMStVHUz5Ys3KTNLz20B7VkkI5ck-aDRtU62lyo52DMN93lxYyjPAwZYBto5_WGx021_f1jeiwpy-fVBjjt3ds5tq2ruIhzNK9IiTVBsBNv6KYcYHg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgE6dbr_LvgLfKfBPAcGRwnxMStVHUz5Ys3KTNLz20B7VkkI5ck-aDRtU62lyo52DMN93lxYyjPAwZYBto5_WGx021_f1jeiwpy-fVBjjt3ds5tq2ruIhzNK9IiTVBsBNv6KYcYHg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJZNlEvU29Dk9XXXQfIWtwTNb9NmBDun5WQxih6T5rWc3xAiNp3aCMXQScU8WuPU5HDirhSuCEuGd1c4l4D-O2vwYX6869RGS7-mWcATr8l4TQuSjf0IRJJ0QeDfejQeVBU55bKas60WQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJZNlEvU29Dk9XXXQfIWtwTNb9NmBDun5WQxih6T5rWc3xAiNp3aCMXQScU8WuPU5HDirhSuCEuGd1c4l4D-O2vwYX6869RGS7-mWcATr8l4TQuSjf0IRJJ0QeDfejQeVBU55bKas60WQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgJYQVKQ6T-YVzhveXrYy1nnsB-czynfo9rrwbpfDhkdQ3liGXd-Vwk5aJuH0kBrjTIqnxH9GILQJP_CJEPWDiFVv9inBG0ki9PaHlceLuWHCE8NCVPvXZIfsoeqcSDEat-qSsSkqyheGR0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgJYQVKQ6T-YVzhveXrYy1nnsB-czynfo9rrwbpfDhkdQ3liGXd-Vwk5aJuH0kBrjTIqnxH9GILQJP_CJEPWDiFVv9inBG0ki9PaHlceLuWHCE8NCVPvXZIfsoeqcSDEat-qSsSkqyheGR0=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgX1N8VhjSdfnWRPYFl31VOYxBa92ljeGUG8nA2ubPTooA3rTVZvg2XKP6Fa6CpGTJZRu_y7PxHikoCiGzxVvMLPSKuX6G3YK6VZ7iBrGtouQaIKRKxfTw1cruHfzMUmn5f5wbmMFU-ZwVe=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgX1N8VhjSdfnWRPYFl31VOYxBa92ljeGUG8nA2ubPTooA3rTVZvg2XKP6Fa6CpGTJZRu_y7PxHikoCiGzxVvMLPSKuX6G3YK6VZ7iBrGtouQaIKRKxfTw1cruHfzMUmn5f5wbmMFU-ZwVe=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3Au7uK_20yCcexLaNB8YUHOcJmn4PC-5qeIpxBkLkAAjgsNhaaiinRsojG-nYMCmz3xzC27Ly3rVItozhG3sHBZYJEXwYtP4Vh3CokBXGAjb-T5ggfPYCIAIK-q_V6Hrn0m-OqzYsd8g-=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3Au7uK_20yCcexLaNB8YUHOcJmn4PC-5qeIpxBkLkAAjgsNhaaiinRsojG-nYMCmz3xzC27Ly3rVItozhG3sHBZYJEXwYtP4Vh3CokBXGAjb-T5ggfPYCIAIK-q_V6Hrn0m-OqzYsd8g-=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjODT0mm2pwrOB1jhqPRIsVtvbSm6IVh6jIho5FmJLuQ2-453wFaUdfyIIKgm23CLrB1-Z8r3jeLYk08mZK9XdKqv8TgSoMcSdf4Lw0tdUq33iwCCClyAskTg72_M1yW0n4j-kTtL9w7lw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjODT0mm2pwrOB1jhqPRIsVtvbSm6IVh6jIho5FmJLuQ2-453wFaUdfyIIKgm23CLrB1-Z8r3jeLYk08mZK9XdKqv8TgSoMcSdf4Lw0tdUq33iwCCClyAskTg72_M1yW0n4j-kTtL9w7lw=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhYbuJ_jw14e2oVoQT3kx57UrbxIPdq0BuH6RU1ftaxHSpdFz1FrQ306dN1U9nYipuVMq04zSlcmJFWcR_IuzKC0pZDSmujRT8QSr4zQz-H79o9oO-U4iRjjKTGMZIGbz-L4it4SminfNAN=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhYbuJ_jw14e2oVoQT3kx57UrbxIPdq0BuH6RU1ftaxHSpdFz1FrQ306dN1U9nYipuVMq04zSlcmJFWcR_IuzKC0pZDSmujRT8QSr4zQz-H79o9oO-U4iRjjKTGMZIGbz-L4it4SminfNAN=s10000"
+        }
+      ],
+      "overall_rating": 4.7,
+      "reviews": 190,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 155
+        },
+        {
+          "stars": 4,
+          "count": 20
+        },
+        {
+          "stars": 3,
+          "count": 7
+        },
+        {
+          "stars": 2,
+          "count": 7
+        },
+        {
+          "stars": 1,
+          "count": 1
+        }
+      ],
+      "location_rating": 5.0,
+      "amenities": [
+        "Free Wi-Fi",
+        "Free parking"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI8peFkuuCvLQbGg0vZy8xMWR4YjF2YjgyEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI8peFkuuCvLQbGg0vZy8xMWR4YjF2YjgyEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Target Hostel",
+      "description": "Proste, przytulne sale sypialne w spokojnym hostelu ze śniadaniem w cenie i wspólną kuchnią.",
+      "property_token": "ChcI3ruQ2uSM9OBlGgsvZy8xdGZibTExNBAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChcI3ruQ2uSM9OBlGgsvZy8xdGZibTExNBAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.2996737,
+        "longitude": 19.9569336
+      },
+      "check_in_time": "14:00",
+      "check_out_time": "11:00",
+      "rate_per_night": {
+        "display_price": "120 zł",
+        "extracted_display_price": 120,
+        "lowest": "120 zł",
+        "extracted_lowest": 120
+      },
+      "total_rate": {
+        "display_price": "240 zł",
+        "extracted_display_price": 240,
+        "lowest": "240 zł",
+        "extracted_lowest": 240
+      },
+      "nearby_places": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "6 min"
+            }
+          ]
+        },
+        {
+          "name": "Zakopane Dworzec - st. 16",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "7 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 43 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "2 godz. 28 min"
+            }
+          ]
+        },
+        {
+          "name": "CHATYNKA - kuchnia ukraińska",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj23eFFDZNzEdXMh1Xj5lWzN5L2qIpvm-MZRScPDPhbzNV9KBchGuPWNcnJ2laG4kohwnBUd1mN_V9yvHwInoNB2CKIqTjqWsOnGkAdW2XHSo9asqFLA-bqxHLOD3qdp33gY7n2=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj23eFFDZNzEdXMh1Xj5lWzN5L2qIpvm-MZRScPDPhbzNV9KBchGuPWNcnJ2laG4kohwnBUd1mN_V9yvHwInoNB2CKIqTjqWsOnGkAdW2XHSo9asqFLA-bqxHLOD3qdp33gY7n2=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWFnvOUwXMUHK7K_smG10qAJJ1K2kD0J4NhhezPFsdndq2XZwMKCeYimODBECysTZn6fzrmemfxRGPsTWnC5XY44BYVa6pGifmSsoWAm_CSh8HrQIosZBYfY1SylMTxSuO31p4Kg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWFnvOUwXMUHK7K_smG10qAJJ1K2kD0J4NhhezPFsdndq2XZwMKCeYimODBECysTZn6fzrmemfxRGPsTWnC5XY44BYVa6pGifmSsoWAm_CSh8HrQIosZBYfY1SylMTxSuO31p4Kg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgx6lgTPbKhKQyAGENuUTtv4m-n10ccO-8RltMRdQclKAjirqo6fVC-EeUCIAuYSuTs9jnP2-1hg2_F_5JInkdBTn39j_J-RUWFsRjce4d9J8zNt0RXEBaPnyDXsG-WC4JzZoo=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgx6lgTPbKhKQyAGENuUTtv4m-n10ccO-8RltMRdQclKAjirqo6fVC-EeUCIAuYSuTs9jnP2-1hg2_F_5JInkdBTn39j_J-RUWFsRjce4d9J8zNt0RXEBaPnyDXsG-WC4JzZoo=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WirMYGzzzz4uohidiEKRdxqQI8ISEXszTCjr9D79R70TV0k78vhoDI95NmV6yYFXKB4857nUlEbzt4vRJFjy9nJlG98HTg6az2wKW_6qVTeoAjiG8uToAKxbt_SFKMQGRUNRBMi7Q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WirMYGzzzz4uohidiEKRdxqQI8ISEXszTCjr9D79R70TV0k78vhoDI95NmV6yYFXKB4857nUlEbzt4vRJFjy9nJlG98HTg6az2wKW_6qVTeoAjiG8uToAKxbt_SFKMQGRUNRBMi7Q=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgZX4Vj4LWRlI8OzMelZA-TCEfVtuYid1zmRvaWCsjHlvkg0uesiknrceJFNEs7BAFyi4I7qsbXqS6xlDcE1428btUeGDGNt5ez0SN9QfManxThCo2a5495poKlTaqTiiPestTtoQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgZX4Vj4LWRlI8OzMelZA-TCEfVtuYid1zmRvaWCsjHlvkg0uesiknrceJFNEs7BAFyi4I7qsbXqS6xlDcE1428btUeGDGNt5ez0SN9QfManxThCo2a5495poKlTaqTiiPestTtoQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJ9KOm0y4VXVcY6pE1F9wPpO3KZLfocau7EL4dEfdbLAnZzsm1tmovGR6R1eXwUjz6Ig7Xsi7FTfeAOxcCsVaYkokosa-FW64-g6F_i5y630ZTM7A8-xviBx0_6N4POrqTt2nV=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJ9KOm0y4VXVcY6pE1F9wPpO3KZLfocau7EL4dEfdbLAnZzsm1tmovGR6R1eXwUjz6Ig7Xsi7FTfeAOxcCsVaYkokosa-FW64-g6F_i5y630ZTM7A8-xviBx0_6N4POrqTt2nV=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAD7GgeGmRLHodusBOgwykgkflbNu8Vtk8BJclJqMEV0ZG4qUBji_SdObPywXnTCWQ9BfgNtYYUWSrG-xTWngv1WgG02bALCx0jBcIRKvQ0Wall2YQIgE49mXlh3yR05JO1mZlxawhIGZW_CtBHn2tOe5T4lNkejRXBfxO4dtyo3TSvW77C_2Zw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/8e/2f/8e2f6d14ec37a27de2fa4d18600b8716b8e6d627.jpeg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgTueSURLhws6fqtJRWPFHIbcSaJibpLncgMWUuw2KfxjH8AUFF-wAqBKTnX9CMeX4uhIANxtpn9iutITXMYCKIqIrqBQDV6q4x-xGuQJ0_tLN445W74G7gjzHmRtHl9AsrkFHRRg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgTueSURLhws6fqtJRWPFHIbcSaJibpLncgMWUuw2KfxjH8AUFF-wAqBKTnX9CMeX4uhIANxtpn9iutITXMYCKIqIrqBQDV6q4x-xGuQJ0_tLN445W74G7gjzHmRtHl9AsrkFHRRg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzELnIHQULCs7j5PIQXhpLvoFzb7h_HCZNi_9JRQkcuvHoCH940Iqeo6cvQIUtIDpU6iiDhjTGq0b0Fcsqu33QVnO6BF0wi8TIRon_Q_9AeRtFo-7GyYmuyOfnl5FDmARMh6jJhg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzELnIHQULCs7j5PIQXhpLvoFzb7h_HCZNi_9JRQkcuvHoCH940Iqeo6cvQIUtIDpU6iiDhjTGq0b0Fcsqu33QVnO6BF0wi8TIRon_Q_9AeRtFo-7GyYmuyOfnl5FDmARMh6jJhg=s10000"
+        }
+      ],
+      "overall_rating": 3.2,
+      "reviews": 444,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 189
+        },
+        {
+          "stars": 4,
+          "count": 53
+        },
+        {
+          "stars": 3,
+          "count": 30
+        },
+        {
+          "stars": 2,
+          "count": 17
+        },
+        {
+          "stars": 1,
+          "count": 155
+        }
+      ],
+      "location_rating": 4.9,
+      "reviews_breakdown": [
+        {
+          "name": "Łazienka",
+          "description": "Bathroom and toiletries",
+          "total_mentioned": 24,
+          "positive": 7,
+          "negative": 15,
+          "neutral": 2,
+          "category_token": "ZRCPsnica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox08qjjYlVmal52YkA0wkTmQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=ZRCPsnica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox08qjjYlVmal52YkA0wkTmQ&engine=google_hotels_reviews&hl=en&property_token=ChcI3ruQ2uSM9OBlGgsvZy8xdGZibTExNBAB"
+        },
+        {
+          "name": "Obsługa",
+          "description": "Service",
+          "total_mentioned": 37,
+          "positive": 25,
+          "negative": 12,
+          "neutral": 0,
+          "category_token": "7D4yK3ica1yRnFiSmp5fVDl5eXBqUVlmcirjCv-k4qNNpemJAMPvDOQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=7D4yK3ica1yRnFiSmp5fVDl5eXBqUVlmcirjCv-k4qNNpemJAMPvDOQ&engine=google_hotels_reviews&hl=en&property_token=ChcI3ruQ2uSM9OBlGgsvZy8xdGZibTExNBAB"
+        },
+        {
+          "name": "Noclegi",
+          "description": "Sleep",
+          "total_mentioned": 15,
+          "positive": 4,
+          "negative": 8,
+          "neutral": 3,
+          "category_token": "imU0SHica1yRnFiSmp5fVDl5aXBOamoB03K__OSc1PRMAJyRCyM",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=imU0SHica1yRnFiSmp5fVDl5aXBOamoB03K__OSc1PRMAJyRCyM&engine=google_hotels_reviews&hl=en&property_token=ChcI3ruQ2uSM9OBlGgsvZy8xdGZibTExNBAB"
+        },
+        {
+          "name": "Kuchnia",
+          "description": "Kitchen",
+          "total_mentioned": 12,
+          "positive": 3,
+          "negative": 6,
+          "neutral": 3,
+          "category_token": "Xx3rkXica1yRnFiSmp5fVDl5uXdmSXJGah7Tcu_S5Iy8zEQAtIkL9A",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=Xx3rkXica1yRnFiSmp5fVDl5uXdmSXJGah7Tcu_S5Iy8zEQAtIkL9A&engine=google_hotels_reviews&hl=en&property_token=ChcI3ruQ2uSM9OBlGgsvZy8xdGZibTExNBAB"
+        },
+        {
+          "name": "Lokalizacja",
+          "description": "Location",
+          "total_mentioned": 26,
+          "positive": 20,
+          "negative": 2,
+          "neutral": 4,
+          "category_token": "UtNPSnica1yRnFiSmp5fVDl5hU8-kJ2Zn8e42ic_OzEnsyoxOSsRAPePDg0",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=UtNPSnica1yRnFiSmp5fVDl5hU8-kJ2Zn8e42ic_OzEnsyoxOSsRAPePDg0&engine=google_hotels_reviews&hl=en&property_token=ChcI3ruQ2uSM9OBlGgsvZy8xdGZibTExNBAB"
+        },
+        {
+          "name": "Czystość",
+          "description": "Cleanliness",
+          "total_mentioned": 20,
+          "positive": 11,
+          "negative": 8,
+          "neutral": 1,
+          "category_token": "PCOrinica1yRnFiSmp5fVDl5tXNOamJeTmZeanExwyrnqsrikvyjs4-0AwAZNxAY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=PCOrinica1yRnFiSmp5fVDl5tXNOamJeTmZeanExwyrnqsrikvyjs4-0AwAZNxAY&engine=google_hotels_reviews&hl=en&property_token=ChcI3ruQ2uSM9OBlGgsvZy8xdGZibTExNBAB"
+        }
+      ],
+      "amenities": [
+        "Free breakfast",
+        "Free Wi-Fi",
+        "Parking",
+        "Kitchen in some rooms",
+        "Kid-friendly"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcI3ruQ2uSM9OBlGgsvZy8xdGZibTExNBAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcI3ruQ2uSM9OBlGgsvZy8xdGZibTExNBAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Hotel Aquarion Family & Friends - Destigo Hotels",
+      "description": "Pokoje o współczesnym wystroju w eleganckim hotelu z restauracją i spa z dwiema saunami.",
+      "link": "https://www.hotelaquarion.pl/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+      "property_token": "ChoIvL3Yv8_mlrinARoNL2cvMTFmeTVjdG5saxAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChoIvL3Yv8_mlrinARoNL2cvMTFmeTVjdG5saxAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.295846999999995,
+        "longitude": 19.964413099999998
+      },
+      "check_in_time": "16:00",
+      "check_out_time": "11:00",
+      "rate_per_night": {
+        "display_price": "792 zł",
+        "extracted_display_price": 792,
+        "lowest": "792 zł",
+        "extracted_lowest": 792
+      },
+      "total_rate": {
+        "display_price": "1584 zł",
+        "extracted_display_price": 1584,
+        "lowest": "1584 zł",
+        "extracted_lowest": 1584
+      },
+      "nearby_places": [
+        {
+          "name": "Termy Zakopiańskie",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        },
+        {
+          "name": "Zakopane Dworzec PKS ul. Chramcówki 35",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "7 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 44 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "2 godz. 31 min"
+            }
+          ]
+        },
+        {
+          "name": "Karczma Chata Zbójnicka",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "2 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "Hotel 4-gwiazdkowy",
+      "extracted_hotel_class": 4,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgsAmYos1FiYrQyP5TtdRDnl8fdh0vFCJbPoXo3RHifBSBpv68O5y-oT8lyJrp2qYTeEQF1cwUxGy6LFEHyr9hH8cOI48NtXPq0RU-iy--LdTAfFNy3MPF37GXjgbvCJmfid7lV=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgsAmYos1FiYrQyP5TtdRDnl8fdh0vFCJbPoXo3RHifBSBpv68O5y-oT8lyJrp2qYTeEQF1cwUxGy6LFEHyr9hH8cOI48NtXPq0RU-iy--LdTAfFNy3MPF37GXjgbvCJmfid7lV=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7Mulsu8VA-q38TffPEkOai6DkF0-Expa24PAvWKV1hlv0o6MdjGavlXB9Mayj6riXbzWRRG5USjAfxVorXxSVeqxVZOR4pxeL_HQD_Xrc_bw880Mu4Z4H238BtSBz2GJS_9Xc=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7Mulsu8VA-q38TffPEkOai6DkF0-Expa24PAvWKV1hlv0o6MdjGavlXB9Mayj6riXbzWRRG5USjAfxVorXxSVeqxVZOR4pxeL_HQD_Xrc_bw880Mu4Z4H238BtSBz2GJS_9Xc=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjv6XNault2uGNdRH09OW0rRQzR-NCSOtUMNIuItGdN8Xf4CHFVZW_vG8QNNJURJh1fUTEjlapSRk8QkwFZp8eMc7LgfeuPZak-XHhZ5jVm-OizbwbnYmsjhZvlRVOOGMZzbFXV=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjv6XNault2uGNdRH09OW0rRQzR-NCSOtUMNIuItGdN8Xf4CHFVZW_vG8QNNJURJh1fUTEjlapSRk8QkwFZp8eMc7LgfeuPZak-XHhZ5jVm-OizbwbnYmsjhZvlRVOOGMZzbFXV=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wii4hzjDAgPKt7QT0cZELPsGGhgVEHuG8Mb-mRWItjNyoFtF2JrzAeQmmC1tFkbjBA_MOJpTyMMWc6cs0KAInSCPuVohuRt-r9gKCQWjIL6ZRo2PE_p2-lKJ10H-ehJ38SKSgSX5g=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wii4hzjDAgPKt7QT0cZELPsGGhgVEHuG8Mb-mRWItjNyoFtF2JrzAeQmmC1tFkbjBA_MOJpTyMMWc6cs0KAInSCPuVohuRt-r9gKCQWjIL6ZRo2PE_p2-lKJ10H-ehJ38SKSgSX5g=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whm5usWQYIupijTa150ZRwUvQ4W1PK_q_8aKlxXIV4nlfxmPJk414NTJrgOH2J4JzNcD4pTTNB_u0Zww99VLr-H5yHSfQt-1LM54XKrPd6PA6CJAZb0F8y7Wr_MO6ZWyKILi6V7=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whm5usWQYIupijTa150ZRwUvQ4W1PK_q_8aKlxXIV4nlfxmPJk414NTJrgOH2J4JzNcD4pTTNB_u0Zww99VLr-H5yHSfQt-1LM54XKrPd6PA6CJAZb0F8y7Wr_MO6ZWyKILi6V7=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADGL8OyZY4sEtPCywDVKT7VCGnHn_HKfYVzMHbiZjN49cJZTNfAlTbpz43PXXWm1Yo5D2_1PGBxW4UJtRFCgmxZFobaAliNm5fW4GaN5Ucbzp17EY4rZYF4tNpCk9OJ18EzSWThdfds3Bjv2jvatSG5dqFL-D5xQtdTFsaHCZ11ft0OnBf37mv6=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/60/606942/606942a_hb_p_006.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAC-zXIQ6NaeBDlwM0Iu3qzAiZPfTjQzUrhfd9Z7wSiBZ3D4BshsmABq5EjhyfHG3I3wsikmHktg-2bIUL5F6B5EbDN4KXP3bSp2XZIbFqcyIxBiRZIZj8Ow7WfEiff5FCbhwUYsNK13C6hyD-pORdn-Alt-oL3nKKjqb_g8Vv9uUylq3-GF2yni=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/60/606942/606942a_hb_ro_034.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiGowjGodXj4-w_JwOZAf5F859o4UghWTenNo0D6RwCvGqMFK85SEY_NEkCUFlC5bxsfGGnWXBUbjf8mfgqi3Qu7lcDIJv3HTRWDAxXrbCkH_0xhnNmh7E93grPw9JSK0hPOZeQYa78FfJJ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiGowjGodXj4-w_JwOZAf5F859o4UghWTenNo0D6RwCvGqMFK85SEY_NEkCUFlC5bxsfGGnWXBUbjf8mfgqi3Qu7lcDIJv3HTRWDAxXrbCkH_0xhnNmh7E93grPw9JSK0hPOZeQYa78FfJJ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-eUNbWkGzcc8W3r3qORMFqZliZ7o3ocunR0N4j4KPn6Yr1hasq_2JwzN5FJodnhR50uyQSc83ZQ__CtNwPguLEzVoThd8ua4oe6Xfxs3AQNWBzGzGdMbw_8MiyPEHvrZCkGifZA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-eUNbWkGzcc8W3r3qORMFqZliZ7o3ocunR0N4j4KPn6Yr1hasq_2JwzN5FJodnhR50uyQSc83ZQ__CtNwPguLEzVoThd8ua4oe6Xfxs3AQNWBzGzGdMbw_8MiyPEHvrZCkGifZA=s10000"
+        }
+      ],
+      "overall_rating": 4.7,
+      "reviews": 4067,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 3256
+        },
+        {
+          "stars": 4,
+          "count": 501
+        },
+        {
+          "stars": 3,
+          "count": 149
+        },
+        {
+          "stars": 2,
+          "count": 60
+        },
+        {
+          "stars": 1,
+          "count": 101
+        }
+      ],
+      "location_rating": 4.9,
+      "reviews_breakdown": [
+        {
+          "name": "Rodzinny",
+          "description": "Family friendly",
+          "total_mentioned": 38,
+          "positive": 31,
+          "negative": 4,
+          "neutral": 3,
+          "category_token": "Hn56Onica1yRnFiSmp5fVDl5vVtibmZOpUJaUWZqXkpOJeOKoPyUqsy8vEoAMesPrw",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=Hn56Onica1yRnFiSmp5fVDl5vVtibmZOpUJaUWZqXkpOJeOKoPyUqsy8vEoAMesPrw&engine=google_hotels_reviews&hl=en&property_token=ChoIvL3Yv8_mlrinARoNL2cvMTFmeTVjdG5saxAB"
+        },
+        {
+          "name": "Śniadanie",
+          "description": "Breakfast",
+          "total_mentioned": 67,
+          "positive": 61,
+          "negative": 3,
+          "neutral": 3,
+          "category_token": "r3AFQHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCeOqo7PyMhNTEvMyUwH8pA6a",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=r3AFQHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCeOqo7PyMhNTEvMyUwH8pA6a&engine=google_hotels_reviews&hl=en&property_token=ChoIvL3Yv8_mlrinARoNL2cvMTFmeTVjdG5saxAB"
+        },
+        {
+          "name": "Obiekt",
+          "description": "Property",
+          "total_mentioned": 87,
+          "positive": 73,
+          "negative": 9,
+          "neutral": 5,
+          "category_token": "dloKKnica1yRnFiSmp5fVDl5RUBRfkFqUUkl4zL_pMzU7BIAtw4MLQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=dloKKnica1yRnFiSmp5fVDl5RUBRfkFqUUkl4zL_pMzU7BIAtw4MLQ&engine=google_hotels_reviews&hl=en&property_token=ChoIvL3Yv8_mlrinARoNL2cvMTFmeTVjdG5saxAB"
+        },
+        {
+          "name": "Obsługa",
+          "description": "Service",
+          "total_mentioned": 70,
+          "positive": 59,
+          "negative": 8,
+          "neutral": 3,
+          "category_token": "7D4yK3ica1yRnFiSmp5fVDl5eXBqUVlmcirjCv-k4qNNpemJAMPvDOQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=7D4yK3ica1yRnFiSmp5fVDl5eXBqUVlmcirjCv-k4qNNpemJAMPvDOQ&engine=google_hotels_reviews&hl=en&property_token=ChoIvL3Yv8_mlrinARoNL2cvMTFmeTVjdG5saxAB"
+        },
+        {
+          "name": "Restauracja",
+          "description": "Restaurant",
+          "total_mentioned": 34,
+          "positive": 31,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "Bj7oknica1yRnFiSmp5fVDl5VVBqcUliaVFiXgnjahg7OSsRABhtDw8",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=Bj7oknica1yRnFiSmp5fVDl5VVBqcUliaVFiXgnjahg7OSsRABhtDw8&engine=google_hotels_reviews&hl=en&property_token=ChoIvL3Yv8_mlrinARoNL2cvMTFmeTVjdG5saxAB"
+        },
+        {
+          "name": "Parking",
+          "description": "Parking",
+          "total_mentioned": 21,
+          "positive": 5,
+          "negative": 15,
+          "neutral": 1,
+          "category_token": "yumor3ica1yRnFiSmp5fVDl5eUBiUXZmXjoTjAEAtNkMAw",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=yumor3ica1yRnFiSmp5fVDl5eUBiUXZmXjoTjAEAtNkMAw&engine=google_hotels_reviews&hl=en&property_token=ChoIvL3Yv8_mlrinARoNL2cvMTFmeTVjdG5saxAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Pools",
+        "Hot tub",
+        "Air conditioning",
+        "Pet-friendly",
+        "Fitness center",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Accessible",
+        "Business center",
+        "Kid-friendly"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIvL3Yv8_mlrinARoNL2cvMTFmeTVjdG5saxAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIvL3Yv8_mlrinARoNL2cvMTFmeTVjdG5saxAB"
+    },
+    {
+      "type": "hotel",
+      "name": "VILLA 11 Folk & Design Zakopane",
+      "description": "Jasne pokoje z widokiem na góry w eleganckim hotelu o przytulnym wystroju z sauną i śniadaniem w cenie.",
+      "link": "http://www.villa11.pl/",
+      "property_token": "ChoIusaXw4HGn_OyARoNL2cvMTFidHd0dGIycBAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChoIusaXw4HGn_OyARoNL2cvMTFidHd0dGIycBAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.2905909,
+        "longitude": 19.9753647
+      },
+      "check_in_time": "15:00",
+      "check_out_time": "11:00",
+      "rate_per_night": {
+        "display_price": "516 zł",
+        "extracted_display_price": 516,
+        "lowest": "516 zł",
+        "extracted_lowest": 516
+      },
+      "total_rate": {
+        "display_price": "1031 zł",
+        "extracted_display_price": 1031,
+        "lowest": "1031 zł",
+        "extracted_lowest": 1031
+      },
+      "nearby_places": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Zakopane Pardałówka 1",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "6 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 44 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "2 godz. 58 min"
+            }
+          ]
+        },
+        {
+          "name": "Restauracja Renesans Zakopane",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "2 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "Hotel 3-gwiazdkowy",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrRoMixS9JFddsv4HgK_qYQzL4yVJu3SdpFjdJG3cBOSmGGk6tYO29NCu3RjaVzvcFBdCfkv2uj-_eUcAszI_LUJVeeEPnQrv580ZeiM1RtqUgPHU-6MjxMhHhbNIpK3FuZH315g=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrRoMixS9JFddsv4HgK_qYQzL4yVJu3SdpFjdJG3cBOSmGGk6tYO29NCu3RjaVzvcFBdCfkv2uj-_eUcAszI_LUJVeeEPnQrv580ZeiM1RtqUgPHU-6MjxMhHhbNIpK3FuZH315g=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgyy0kHGO3w2mmWUDiNH-Ti3tCwviVx5stxCEtqWEbxvPVTowyAihtxpjV-Nfw7OKd7nSlf-hlenGmlwkAJ7GYJFz2D5nlSp8B39mkjsLkS82ZMqfH5N6uUTATPewD_1tg1hFjd=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgyy0kHGO3w2mmWUDiNH-Ti3tCwviVx5stxCEtqWEbxvPVTowyAihtxpjV-Nfw7OKd7nSlf-hlenGmlwkAJ7GYJFz2D5nlSp8B39mkjsLkS82ZMqfH5N6uUTATPewD_1tg1hFjd=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjlNuaB1YtgZc1eCt0QIwYQx8Eg00w7gKClzooVi4cBcaLiIYMVXqecaSYP5Jt62d3CDAAchoYzm-k-gfwmVQAM911ZaZC4BYqB1TQfbwE0cw2V8Zt9BNCmfQ0eZTCWbrPbVteP=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjlNuaB1YtgZc1eCt0QIwYQx8Eg00w7gKClzooVi4cBcaLiIYMVXqecaSYP5Jt62d3CDAAchoYzm-k-gfwmVQAM911ZaZC4BYqB1TQfbwE0cw2V8Zt9BNCmfQ0eZTCWbrPbVteP=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPelQKdNRLnKFGcjzbDiFFrLYgT7sc8sqZFW4yonfNwxvPLDH2c0lGW1r-6PNctG7BWitNbxr_lfxjF8BazvGvCUcdLTdsHjouRJLCMogHaHHXHflvSGxC7O2n8Dxsi66S2hci=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPelQKdNRLnKFGcjzbDiFFrLYgT7sc8sqZFW4yonfNwxvPLDH2c0lGW1r-6PNctG7BWitNbxr_lfxjF8BazvGvCUcdLTdsHjouRJLCMogHaHHXHflvSGxC7O2n8Dxsi66S2hci=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcMbcHL_rBv_HJX5c2y6fBhDZBsYK5mipKiakEo8isdlrru6ycLuztT325fWPEdLP7Giazt0nl5yfiskrpQSm3OaMFZhqwNMjz6VTH0DTRmxKvvAaCd-UW_k1_1ZZc88_tbN07Ag=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcMbcHL_rBv_HJX5c2y6fBhDZBsYK5mipKiakEo8isdlrru6ycLuztT325fWPEdLP7Giazt0nl5yfiskrpQSm3OaMFZhqwNMjz6VTH0DTRmxKvvAaCd-UW_k1_1ZZc88_tbN07Ag=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjtPwPZI7OR22URIC0_xo-8i18BMdGqCevTvYdsCmpu2xXDFh4jF68q_uGTlsYE6nR8mWfBdWS0DNgs7lPjUq0Bus3-3Ghe8ZhM61cJj-sMEgQ3ggIr5XWdUAWjbOVIZJ81Scqu=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjtPwPZI7OR22URIC0_xo-8i18BMdGqCevTvYdsCmpu2xXDFh4jF68q_uGTlsYE6nR8mWfBdWS0DNgs7lPjUq0Bus3-3Ghe8ZhM61cJj-sMEgQ3ggIr5XWdUAWjbOVIZJ81Scqu=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WigKUJf64duMcuW2aDq7klCxKFLBVl1o-LRp7NgNq7wG4igOiaYcDerbT5G6Ux7gagHMeMu4Y1W1jXeIYXZcVYFVSXCNUriHOkD7Fe9dQOHeMKdWOkqiOPwN38opCg47yovZuo1=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WigKUJf64duMcuW2aDq7klCxKFLBVl1o-LRp7NgNq7wG4igOiaYcDerbT5G6Ux7gagHMeMu4Y1W1jXeIYXZcVYFVSXCNUriHOkD7Fe9dQOHeMKdWOkqiOPwN38opCg47yovZuo1=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjFnctmKtDkGMrY4UgiMLPXG7WLYId-OLA2zehPGwxPwzuS8c5VpW1945pb98AzS-dzMKdcs3wmgtoZ0HULkteIdkdNw5eIa5XH00RKdpt6jJ7jl8oiq_JXrFByYYg3I4knzhv5=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjFnctmKtDkGMrY4UgiMLPXG7WLYId-OLA2zehPGwxPwzuS8c5VpW1945pb98AzS-dzMKdcs3wmgtoZ0HULkteIdkdNw5eIa5XH00RKdpt6jJ7jl8oiq_JXrFByYYg3I4knzhv5=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADZbzVGT5uaTdhutrusBR0oeRySUu2x0k4pFkNQmcZbWsod0d6EX0s5LCsHP560m2yJNu_3qyC5E7WlnlDFtYfWwoEPRv5cK1LEaHgIXBaspXJOIRirUN4LKA5J_TAonjIuuKsM-Exq1PFeTKTmAON6VcZpB976G4x6VvLvsgu6QS8y0M6tr246vg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/20000000/19440000/19431600/19431501/23826978.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+        }
+      ],
+      "overall_rating": 4.8,
+      "reviews": 600,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 541
+        },
+        {
+          "stars": 4,
+          "count": 43
+        },
+        {
+          "stars": 3,
+          "count": 5
+        },
+        {
+          "stars": 2,
+          "count": 4
+        },
+        {
+          "stars": 1,
+          "count": 7
+        }
+      ],
+      "location_rating": 4.8,
+      "reviews_breakdown": [
+        {
+          "name": "Śniadanie",
+          "description": "Breakfast",
+          "total_mentioned": 20,
+          "positive": 19,
+          "negative": 1,
+          "neutral": 0,
+          "category_token": "r3AFQHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCeOqo7PyMhNTEvMyUwH8pA6a",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=r3AFQHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCeOqo7PyMhNTEvMyUwH8pA6a&engine=google_hotels_reviews&hl=en&property_token=ChoIusaXw4HGn_OyARoNL2cvMTFidHd0dGIycBAB"
+        },
+        {
+          "name": "Obiekt",
+          "description": "Property",
+          "total_mentioned": 18,
+          "positive": 18,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "dloKKnica1yRnFiSmp5fVDl5RUBRfkFqUUkl4zL_pMzU7BIAtw4MLQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=dloKKnica1yRnFiSmp5fVDl5RUBRfkFqUUkl4zL_pMzU7BIAtw4MLQ&engine=google_hotels_reviews&hl=en&property_token=ChoIusaXw4HGn_OyARoNL2cvMTFidHd0dGIycBAB"
+        },
+        {
+          "name": "Obsługa",
+          "description": "Service",
+          "total_mentioned": 11,
+          "positive": 10,
+          "negative": 1,
+          "neutral": 0,
+          "category_token": "7D4yK3ica1yRnFiSmp5fVDl5eXBqUVlmcirjCv-k4qNNpemJAMPvDOQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=7D4yK3ica1yRnFiSmp5fVDl5eXBqUVlmcirjCv-k4qNNpemJAMPvDOQ&engine=google_hotels_reviews&hl=en&property_token=ChoIusaXw4HGn_OyARoNL2cvMTFidHd0dGIycBAB"
+        },
+        {
+          "name": "Pokój",
+          "description": "Room amenities",
+          "total_mentioned": 11,
+          "positive": 10,
+          "negative": 1,
+          "neutral": 0,
+          "category_token": "2JCZtnica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox47KA_OzDm7MABewO9g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=2JCZtnica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox47KA_OzDm7MABewO9g&engine=google_hotels_reviews&hl=en&property_token=ChoIusaXw4HGn_OyARoNL2cvMTFidHd0dGIycBAB"
+        },
+        {
+          "name": "Restauracja",
+          "description": "Restaurant",
+          "total_mentioned": 8,
+          "positive": 7,
+          "negative": 1,
+          "neutral": 0,
+          "category_token": "9KN_nXica1yRnFiSmp5fVDl5VVBqcUliaVFiXgnDahg7OSsRABhgDw4",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=9KN_nXica1yRnFiSmp5fVDl5VVBqcUliaVFiXgnDahg7OSsRABhgDw4&engine=google_hotels_reviews&hl=en&property_token=ChoIusaXw4HGn_OyARoNL2cvMTFidHd0dGIycBAB"
+        },
+        {
+          "name": "Lokalizacja",
+          "description": "Location",
+          "total_mentioned": 10,
+          "positive": 8,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "UtNPSnica1yRnFiSmp5fVDl5hU8-kJ2Zn8e42ic_OzEnsyoxOSsRAPePDg0",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=UtNPSnica1yRnFiSmp5fVDl5hU8-kJ2Zn8e42ic_OzEnsyoxOSsRAPePDg0&engine=google_hotels_reviews&hl=en&property_token=ChoIusaXw4HGn_OyARoNL2cvMTFidHd0dGIycBAB"
+        }
+      ],
+      "amenities": [
+        "Free breakfast",
+        "Free Wi-Fi",
+        "Free parking",
+        "Air conditioning",
+        "Airport shuttle",
+        "Kid-friendly"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIusaXw4HGn_OyARoNL2cvMTFidHd0dGIycBAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIusaXw4HGn_OyARoNL2cvMTFidHd0dGIycBAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Hotel Tatra",
+      "description": "Kameralny hotel z basenami, spa, kręgielnią, restauracją i dwoma barami.",
+      "link": "https://www.hoteltatra.pl/",
+      "property_token": "ChkIzYbw-_asndo1Gg0vZy8xMWI2cTd0MnZ0EAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChkIzYbw-_asndo1Gg0vZy8xMWI2cTd0MnZ0EAE&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.2913989,
+        "longitude": 20.0127185
+      },
+      "check_in_time": "15:00",
+      "check_out_time": "12:00",
+      "rate_per_night": {
+        "display_price": "510 zł",
+        "extracted_display_price": 510,
+        "lowest": "510 zł",
+        "extracted_lowest": 510
+      },
+      "total_rate": {
+        "display_price": "1020 zł",
+        "extracted_display_price": 1020,
+        "lowest": "1020 zł",
+        "extracted_lowest": 1020
+      },
+      "nearby_places": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "10 min"
+            }
+          ]
+        },
+        {
+          "name": "Cyrhla Kościół",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 45 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "3 godz. 22 min"
+            }
+          ]
+        },
+        {
+          "name": "Restauracja & Pizzeria KOSZYSTA",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "Hotel 3-gwiazdkowy",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjN6WshtZxb4v6UyETKwXty267gHNl3CFsdkZAxHrPrGhzhbPQehIOzTEuwLURoFfvzV5t-j7KNPx2S7Kwh-Vlskqg9Grno7RftxxyuUX1kvT84MmG7rhCS5wyNMw7i7xiwabo0pw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjN6WshtZxb4v6UyETKwXty267gHNl3CFsdkZAxHrPrGhzhbPQehIOzTEuwLURoFfvzV5t-j7KNPx2S7Kwh-Vlskqg9Grno7RftxxyuUX1kvT84MmG7rhCS5wyNMw7i7xiwabo0pw=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgvB23lOlX28AkpUqXlfwUzNZ5xaxUA2Z_nMDlzl1AkBr4BhYtQu620-gcgLFXP3aPKpbp1O21PIxJ4UxWplJ9dP_7xTOAYTMP1ZVkV_Lbmkmbqijk1QGnNasyAsw7NRmNOn8AN=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgvB23lOlX28AkpUqXlfwUzNZ5xaxUA2Z_nMDlzl1AkBr4BhYtQu620-gcgLFXP3aPKpbp1O21PIxJ4UxWplJ9dP_7xTOAYTMP1ZVkV_Lbmkmbqijk1QGnNasyAsw7NRmNOn8AN=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgINcdDyIJGT5dn9YE1Eb5TRPBDBjYv-KmPSFToFxnyPaaBhejgbBxkhNuNZcqehYSnVIZYK-ZE9RVpub2ZcbW9B2WdN-SZqqcyKhr6oeXfiGcSAwQe4jxr1W1eMv3onuDUUGsj=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgINcdDyIJGT5dn9YE1Eb5TRPBDBjYv-KmPSFToFxnyPaaBhejgbBxkhNuNZcqehYSnVIZYK-ZE9RVpub2ZcbW9B2WdN-SZqqcyKhr6oeXfiGcSAwQe4jxr1W1eMv3onuDUUGsj=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgkRVYKmxTRuVMrx4ZpaJu4FJ8OFiJoxvSV2sBmnj3h9fy2cbnn1o5sD3vzBuNlluEW2Y7H-CWLinc3fyqyuzfdFeg4IqEs4OlA--8LDdG1zCvwnbFkOtRI_oae4LqQeoeb3c9-kA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgkRVYKmxTRuVMrx4ZpaJu4FJ8OFiJoxvSV2sBmnj3h9fy2cbnn1o5sD3vzBuNlluEW2Y7H-CWLinc3fyqyuzfdFeg4IqEs4OlA--8LDdG1zCvwnbFkOtRI_oae4LqQeoeb3c9-kA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhRBvcqW1KyOZEtuYPDfM6vAwA5x8QIrOUOnf70Hv3tT3P64t8DF-A2Fjl3-mfkEV9sgzdDbXDMp_IG4gQt5KJ8kjGoWl5yKANVbX5LENsPZhf_Bh6ba5k5YVaWT-T0QthCc38mDHbQUx48=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhRBvcqW1KyOZEtuYPDfM6vAwA5x8QIrOUOnf70Hv3tT3P64t8DF-A2Fjl3-mfkEV9sgzdDbXDMp_IG4gQt5KJ8kjGoWl5yKANVbX5LENsPZhf_Bh6ba5k5YVaWT-T0QthCc38mDHbQUx48=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhbiajduyAWCORGLU3EHcXnqR2qNvPOdQA2RFDJ8VD1JSOd4-gR_7T4EAeqYoW-AcDjl6ymZYY9YhOVGCG_Bb8NgcxgKEGM51ZfPqLdTVN52FF5DsoyC_0rdPUxsk9zAySzClQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhbiajduyAWCORGLU3EHcXnqR2qNvPOdQA2RFDJ8VD1JSOd4-gR_7T4EAeqYoW-AcDjl6ymZYY9YhOVGCG_Bb8NgcxgKEGM51ZfPqLdTVN52FF5DsoyC_0rdPUxsk9zAySzClQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgqk3zuiQvXT-AdW5fPU_oSUCo6h8TfuDBtPMH55PqX7Q5CZclqvxprm-0PV-GlzNa54YuEncHpVzCAhRMxfDWXod9RwnwDipEmiakTDREfKHnTZw0GY329j33cObWYkGBHppC7=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgqk3zuiQvXT-AdW5fPU_oSUCo6h8TfuDBtPMH55PqX7Q5CZclqvxprm-0PV-GlzNa54YuEncHpVzCAhRMxfDWXod9RwnwDipEmiakTDREfKHnTZw0GY329j33cObWYkGBHppC7=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgjvfB77a8V_vOjVNk1P6mg3TCi2V-zXDLGCIg2monzhke1mLXR5ckd_jhhQnfPZPcoQHlVCggsA6Cp_GWQ4tjAXp6t1piVAB5MXL2fv6cX717fMCQhzA5GLqtiFtK2r0D3LSqTfg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgjvfB77a8V_vOjVNk1P6mg3TCi2V-zXDLGCIg2monzhke1mLXR5ckd_jhhQnfPZPcoQHlVCggsA6Cp_GWQ4tjAXp6t1piVAB5MXL2fv6cX717fMCQhzA5GLqtiFtK2r0D3LSqTfg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAWi0f6L2A8xiWgB5arNgoyG5d6shfFdNynsQjwgclQrSJdc-T75IwWQ2S8Z2FM2ELPolKo78EG_9F1_urPpvEwsZDe1pv-x0plvxPsMuCTaRGBHtCJWmHn1Jcn8k9yJnd0P--gjKLE7EvBE49dKU2pOrBf7LJ2Ma-DgCf_g4UgLa_BTxuUEQ8m=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/95000000/94660000/94657800/94657765/894181aa.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+        }
+      ],
+      "overall_rating": 4.6,
+      "reviews": 3116,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 2267
+        },
+        {
+          "stars": 4,
+          "count": 563
+        },
+        {
+          "stars": 3,
+          "count": 156
+        },
+        {
+          "stars": 2,
+          "count": 41
+        },
+        {
+          "stars": 1,
+          "count": 89
+        }
+      ],
+      "location_rating": 3.7,
+      "reviews_breakdown": [
+        {
+          "name": "Fitness",
+          "description": "Fitness",
+          "total_mentioned": 12,
+          "positive": 9,
+          "negative": 1,
+          "neutral": 2,
+          "category_token": "PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg&engine=google_hotels_reviews&hl=en&property_token=ChkIzYbw-_asndo1Gg0vZy8xMWI2cTd0MnZ0EAE"
+        },
+        {
+          "name": "Usługi Wellness",
+          "description": "Wellness",
+          "total_mentioned": 10,
+          "positive": 6,
+          "negative": 1,
+          "neutral": 3,
+          "category_token": "B79GLnica1yRnFiSmp5fVDl5RXhqTk5eanEx48bQ4qNNpemZhxbAhABkIhHF",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B79GLnica1yRnFiSmp5fVDl5RXhqTk5eanEx48bQ4qNNpemZhxbAhABkIhHF&engine=google_hotels_reviews&hl=en&property_token=ChkIzYbw-_asndo1Gg0vZy8xMWI2cTd0MnZ0EAE"
+        },
+        {
+          "name": "Obsługa",
+          "description": "Service",
+          "total_mentioned": 17,
+          "positive": 12,
+          "negative": 4,
+          "neutral": 1,
+          "category_token": "rxgwb3ica1yRnFiSmp5fVDl5eXBqUVlmcirDCv-k4qNNpemJAMPlDOM",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=rxgwb3ica1yRnFiSmp5fVDl5eXBqUVlmcirDCv-k4qNNpemJAMPlDOM&engine=google_hotels_reviews&hl=en&property_token=ChkIzYbw-_asndo1Gg0vZy8xMWI2cTd0MnZ0EAE"
+        },
+        {
+          "name": "Śniadanie",
+          "description": "Breakfast",
+          "total_mentioned": 15,
+          "positive": 11,
+          "negative": 2,
+          "neutral": 2,
+          "category_token": "r3AFQHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCeOqo7PyMhNTEvMyUwH8pA6a",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=r3AFQHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCeOqo7PyMhNTEvMyUwH8pA6a&engine=google_hotels_reviews&hl=en&property_token=ChkIzYbw-_asndo1Gg0vZy8xMWI2cTd0MnZ0EAE"
+        },
+        {
+          "name": "Spa",
+          "description": "Spa",
+          "total_mentioned": 7,
+          "positive": 5,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "0CBn_Hica1yRnFiSmp5fVDl5cXBBIgOIAABfLwip",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=0CBn_Hica1yRnFiSmp5fVDl5cXBBIgOIAABfLwip&engine=google_hotels_reviews&hl=en&property_token=ChkIzYbw-_asndo1Gg0vZy8xMWI2cTd0MnZ0EAE"
+        },
+        {
+          "name": "Obiekt",
+          "description": "Property",
+          "total_mentioned": 16,
+          "positive": 9,
+          "negative": 4,
+          "neutral": 3,
+          "category_token": "dloKKnica1yRnFiSmp5fVDl5RUBRfkFqUUkl4zL_pMzU7BIAtw4MLQ",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=dloKKnica1yRnFiSmp5fVDl5RUBRfkFqUUkl4zL_pMzU7BIAtw4MLQ&engine=google_hotels_reviews&hl=en&property_token=ChkIzYbw-_asndo1Gg0vZy8xMWI2cTd0MnZ0EAE"
+        }
+      ],
+      "amenities": [
+        "Free breakfast",
+        "Free Wi-Fi",
+        "Free parking",
+        "Indoor pool",
+        "Hot tub",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Business center",
+        "Kid-friendly"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIzYbw-_asndo1Gg0vZy8xMWI2cTd0MnZ0EAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIzYbw-_asndo1Gg0vZy8xMWI2cTd0MnZ0EAE"
+    },
+    {
+      "type": "hotel",
+      "name": "BIAŁY MIŚ ART & DESIGN APARTAMENTY",
+      "link": "http://www.bialymis.pl/",
+      "property_token": "ChoI1K2z3cHq-rfhARoNL2cvMTFxOWhuMzhmZBAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChoI1K2z3cHq-rfhARoNL2cvMTFxOWhuMzhmZBAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.286248099999995,
+        "longitude": 19.9338435
+      },
+      "check_in_time": "15:00",
+      "rate_per_night": {
+        "display_price": "624 zł",
+        "extracted_display_price": 624,
+        "lowest": "624 zł",
+        "extracted_lowest": 624
+      },
+      "total_rate": {
+        "display_price": "1248 zł",
+        "extracted_display_price": 1248,
+        "lowest": "1248 zł",
+        "extracted_lowest": 1248
+      },
+      "nearby_places": [
+        {
+          "name": "Giewont",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "7 min"
+            }
+          ]
+        },
+        {
+          "name": "Skibówki I",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 49 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "2 godz. 54 min"
+            }
+          ]
+        },
+        {
+          "name": "SOPA karczma",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "10 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiqA37WINxoX-QIad9uYblA39EAoWkh17aa_fKbo2b60TztDdPdji_AJgAMAF4RL2g_6qiN5-mhEmf2FiWVXNXzooXKFBKxiBbgEIMkalXiRzfsQof7qe9m4lMYDVoGQsJ-9sNiX0HNCUM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiqA37WINxoX-QIad9uYblA39EAoWkh17aa_fKbo2b60TztDdPdji_AJgAMAF4RL2g_6qiN5-mhEmf2FiWVXNXzooXKFBKxiBbgEIMkalXiRzfsQof7qe9m4lMYDVoGQsJ-9sNiX0HNCUM=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiZVZ_QOPcEouPnSsIRlTtuxZEct_wDwwlBouQ6ZJPh_pKuOZZbM5QZtHLtp10ggYFIUtyGf8MnIhCyUO6-XuIsHGhz4v-Gz0wXjwrSQQdhh5Zxj8cFJqgOCvZZ7-dBPjphDqpDODosnbJ2=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiZVZ_QOPcEouPnSsIRlTtuxZEct_wDwwlBouQ6ZJPh_pKuOZZbM5QZtHLtp10ggYFIUtyGf8MnIhCyUO6-XuIsHGhz4v-Gz0wXjwrSQQdhh5Zxj8cFJqgOCvZZ7-dBPjphDqpDODosnbJ2=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0GuRwZ-t7KmdOR4ZnDRLQRIaXtH-rqQ7IvD8-VzAD0bDbhax3gsaE2mYHg4CoKlEbbSyznyykWFjJhdMqnhG-ah6UbMCvoSlwrUWLXSlDRMhv6I5yx1UAo2vmPZMOBZDL1dY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0GuRwZ-t7KmdOR4ZnDRLQRIaXtH-rqQ7IvD8-VzAD0bDbhax3gsaE2mYHg4CoKlEbbSyznyykWFjJhdMqnhG-ah6UbMCvoSlwrUWLXSlDRMhv6I5yx1UAo2vmPZMOBZDL1dY=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhFdSiLEoY5u3ddkNnPn4-wJUidGQTGp-URjTypSzcwS_Il7EXnEiwHP9SlupXLPNiHXz28o0R0hfRszj8I-uPC9tTtRP3pJXi-0588d_bLdOnPUrsZi-KlKe8dL_m0yTlwFz9u=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhFdSiLEoY5u3ddkNnPn4-wJUidGQTGp-URjTypSzcwS_Il7EXnEiwHP9SlupXLPNiHXz28o0R0hfRszj8I-uPC9tTtRP3pJXi-0588d_bLdOnPUrsZi-KlKe8dL_m0yTlwFz9u=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgVAhhN01UZEzIiYiXdmIDV83qbY3noWbX4NfX82q_wLrz3s6okXoVt962RSBSxtReGnJ4lSudeRumQ7iM1BeosV4_YgXjtyCc669ESGhRyR_r75ZRbzI6yFfZMb1KyOmUnTMFhTRv6m_4i=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgVAhhN01UZEzIiYiXdmIDV83qbY3noWbX4NfX82q_wLrz3s6okXoVt962RSBSxtReGnJ4lSudeRumQ7iM1BeosV4_YgXjtyCc669ESGhRyR_r75ZRbzI6yFfZMb1KyOmUnTMFhTRv6m_4i=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgYEvnbXLHm4uQFrV7q6nX8i04MhWITFDiKonIW4vlwpCwJE5CDWAdioVB34KglEFgb-2Py6SF05LiXik7Qmod7ugpZwIIYdq6ysYrNvI0-nrf9CIrIl2Bv96391b6mS7Jxao7Q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgYEvnbXLHm4uQFrV7q6nX8i04MhWITFDiKonIW4vlwpCwJE5CDWAdioVB34KglEFgb-2Py6SF05LiXik7Qmod7ugpZwIIYdq6ysYrNvI0-nrf9CIrIl2Bv96391b6mS7Jxao7Q=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgVrnEvxvbYrfUcBPb5uxfPLjx42XiG0jhPj923AJOVpzUi3ylVljUYZihn3-AZGEuu2RjxIMyrahk5j3dw7j8FH3WWzjFrMhqnXHZs6sxeHQofiUuSnryVXoL7VVgz3wgFhIhl=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgVrnEvxvbYrfUcBPb5uxfPLjx42XiG0jhPj923AJOVpzUi3ylVljUYZihn3-AZGEuu2RjxIMyrahk5j3dw7j8FH3WWzjFrMhqnXHZs6sxeHQofiUuSnryVXoL7VVgz3wgFhIhl=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhGw7TOt9FWSsJ3i0iO2NT3omdXEkdsuwrGuR12-Cw4m6Zts-8x2od4x9SWUei_kP60hDwqfsFyuaOtfGlKt-5Zh92XnofCtZtjAQ4vX7s_Hwt0aAEMXxUmv4rJvNPJIho32gxR=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhGw7TOt9FWSsJ3i0iO2NT3omdXEkdsuwrGuR12-Cw4m6Zts-8x2od4x9SWUei_kP60hDwqfsFyuaOtfGlKt-5Zh92XnofCtZtjAQ4vX7s_Hwt0aAEMXxUmv4rJvNPJIho32gxR=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQoc7VCf9bEYuAvs1Ew-xlBRG5vWfGOBgygDRpHMVY9NHSMLmxAms9C--MlFaZmXRe3zup9mUHOGCbvadWOcpglxJ6Bv9ciapM_0n_Lr-9tQYjACWDIkr4Dd3U232SgTJdXoZO=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQoc7VCf9bEYuAvs1Ew-xlBRG5vWfGOBgygDRpHMVY9NHSMLmxAms9C--MlFaZmXRe3zup9mUHOGCbvadWOcpglxJ6Bv9ciapM_0n_Lr-9tQYjACWDIkr4Dd3U232SgTJdXoZO=s10000"
+        }
+      ],
+      "overall_rating": 4.9,
+      "reviews": 40,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 36
+        },
+        {
+          "stars": 4,
+          "count": 4
+        },
+        {
+          "stars": 3,
+          "count": 0
+        },
+        {
+          "stars": 2,
+          "count": 0
+        },
+        {
+          "stars": 1,
+          "count": 0
+        }
+      ],
+      "location_rating": 4.1,
+      "amenities": [
+        "Free breakfast",
+        "Free Wi-Fi",
+        "Free parking",
+        "Kitchen"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI1K2z3cHq-rfhARoNL2cvMTFxOWhuMzhmZBAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI1K2z3cHq-rfhARoNL2cvMTFxOWhuMzhmZBAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Rezydencja NOVA na Gubałówce",
+      "description": "Ekskluzywny hotel z rustykalno-eleganckimi pokojami, stylową restauracją, krytym basenem i saunami.",
+      "link": "https://www.rezydencjanova.pl/",
+      "property_token": "ChkIk6bL_v_ujvVVGg0vZy8xMWZ4eng3czIzEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChkIk6bL_v_ujvVVGg0vZy8xMWZ4eng3czIzEAE&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.3039802,
+        "longitude": 19.9142528
+      },
+      "check_in_time": "15:00",
+      "check_out_time": "11:00",
+      "rate_per_night": {
+        "display_price": "675 zł",
+        "extracted_display_price": 675,
+        "lowest": "675 zł",
+        "extracted_lowest": 675
+      },
+      "total_rate": {
+        "display_price": "1350 zł",
+        "extracted_display_price": 1350,
+        "lowest": "1350 zł",
+        "extracted_lowest": 1350
+      },
+      "nearby_places": [
+        {
+          "name": "Gubałówka",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "7 min"
+            }
+          ]
+        },
+        {
+          "name": "Kościelisko Butorowy",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 52 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "3 godz."
+            }
+          ]
+        },
+        {
+          "name": "Szałas Na Polanie",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "6 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "Hotel 4-gwiazdkowy",
+      "extracted_hotel_class": 4,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfyX8gku-RnXTF07PAtx-uDKfdW-OT1DrmuDqi9frTEH4caw36LnZH9faFYKgFH9IAlhph2JRDF1Xo9teotRuzoKYc5-SJvakYGEZYqwScrqriWDSFgSOYWyy1AxeYDzhIICpjCA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfyX8gku-RnXTF07PAtx-uDKfdW-OT1DrmuDqi9frTEH4caw36LnZH9faFYKgFH9IAlhph2JRDF1Xo9teotRuzoKYc5-SJvakYGEZYqwScrqriWDSFgSOYWyy1AxeYDzhIICpjCA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0SjwKtt-08q69eQH9ggJvz3SukVzLLDouZhYsYUR_sMP4KsqpNckMXGQepuILl5_cC_FW6Napmwkm44eR5IUeYgGiyQ12ca_52dkI3WYfIteB7c4MHBKVsqUvRrT5i6hIkZ6hFw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0SjwKtt-08q69eQH9ggJvz3SukVzLLDouZhYsYUR_sMP4KsqpNckMXGQepuILl5_cC_FW6Napmwkm44eR5IUeYgGiyQ12ca_52dkI3WYfIteB7c4MHBKVsqUvRrT5i6hIkZ6hFw=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjtwbEECxOHv5KaccEanQ3xyWrRJ7_tNwpNixmPK8CxOuTrdepf23KvqSYAbqFpjHjrdaJ8r5CQP_SRziwz4LbLJ0LmGISatyHqNV9T9RLTgrRlOZpg7HBHBtM52h6O7j8PPNzgkK5oQdwK=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjtwbEECxOHv5KaccEanQ3xyWrRJ7_tNwpNixmPK8CxOuTrdepf23KvqSYAbqFpjHjrdaJ8r5CQP_SRziwz4LbLJ0LmGISatyHqNV9T9RLTgrRlOZpg7HBHBtM52h6O7j8PPNzgkK5oQdwK=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhCElUZ7Q-e43nq_9qBM5M0pmOSAJNiaVRzX7H0QiyRb-4JPNIrh30WreE6SU7EvvmoJz7cf_1_M7caJjbYHBC2_3skX6RtwMbvoV99RHCrABzuIGBGQ2wxAfsPaGzbWaatv3GNX08D0nRA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhCElUZ7Q-e43nq_9qBM5M0pmOSAJNiaVRzX7H0QiyRb-4JPNIrh30WreE6SU7EvvmoJz7cf_1_M7caJjbYHBC2_3skX6RtwMbvoV99RHCrABzuIGBGQ2wxAfsPaGzbWaatv3GNX08D0nRA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiKspvjBOnp-5LrLWPFixnNF1oR9_AisABRnVFcb2fIXyQJ1sPP-rywsy4wpy0n1NyuEe-NutoXR4fs3WVvYC3oBrYWl2hk5d4goy62BgXzm0srQVbZWlHaMMkqi9clyH-FFRt1xHKpKQP=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiKspvjBOnp-5LrLWPFixnNF1oR9_AisABRnVFcb2fIXyQJ1sPP-rywsy4wpy0n1NyuEe-NutoXR4fs3WVvYC3oBrYWl2hk5d4goy62BgXzm0srQVbZWlHaMMkqi9clyH-FFRt1xHKpKQP=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEMWH6GAR0crqHpa5_6nA6XBDT-9cHrbEHE60MqRIrcDlbtBfdSMY212nvzus30Z5O2HYo2Q6Xh2KIpwJgyMNkcSsYvtQRj8qV2_sEyJYQRxfkqlibPqfi_5GIK6yCCVloxUklOHVtrHI=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEMWH6GAR0crqHpa5_6nA6XBDT-9cHrbEHE60MqRIrcDlbtBfdSMY212nvzus30Z5O2HYo2Q6Xh2KIpwJgyMNkcSsYvtQRj8qV2_sEyJYQRxfkqlibPqfi_5GIK6yCCVloxUklOHVtrHI=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh808KyDvfV5fmJDSXa_KnztAWrp5vH7vuTRup1gnEMlpb0wKR-lSUPhNTbQjRIuzL_dOU_H1E6sgn8G8UJaz85MqS_TenzhJm5d746n1AWLaJgQ0kNurmCzJl7rPvnQc_Vy8zRhYapSZ6q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh808KyDvfV5fmJDSXa_KnztAWrp5vH7vuTRup1gnEMlpb0wKR-lSUPhNTbQjRIuzL_dOU_H1E6sgn8G8UJaz85MqS_TenzhJm5d746n1AWLaJgQ0kNurmCzJl7rPvnQc_Vy8zRhYapSZ6q=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRACZpg7IA4xYeKVNge6IWXSPWnBqevpqcncMRCOJwcUSKC9YR6cDGKiN3yzXo26P0EftW9wVc9uboB3sym4YUvzTZhNcA0fVXgSy5XGkLkTTkVZWYFdbqglSj_aFMgxrco7SWfkrxnhvHNM1iQ5l92Tjbn252Is4gSSR42aM67J5TD0OCBTqF5Ly=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/3f/8c/3f8c0043182c03ce830c27d8d2665e1fddb9f535.jpeg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgZbEkRTI2554oj3vvwsL0Uj3FglzcRJFdMyXeqGcVYzbs0T4vIok7buu_xNXKVw_13LwavJPkaow1pr8t_l21hSNgNCmiWzyTEwlEW9QHw9Z7H5Xt74BmmNAhmJ4tGkAt8F6WcvItHttBM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgZbEkRTI2554oj3vvwsL0Uj3FglzcRJFdMyXeqGcVYzbs0T4vIok7buu_xNXKVw_13LwavJPkaow1pr8t_l21hSNgNCmiWzyTEwlEW9QHw9Z7H5Xt74BmmNAhmJ4tGkAt8F6WcvItHttBM=s10000"
+        }
+      ],
+      "overall_rating": 4.5,
+      "reviews": 1286,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 986
+        },
+        {
+          "stars": 4,
+          "count": 138
+        },
+        {
+          "stars": 3,
+          "count": 65
+        },
+        {
+          "stars": 2,
+          "count": 42
+        },
+        {
+          "stars": 1,
+          "count": 55
+        }
+      ],
+      "location_rating": 3.7,
+      "reviews_breakdown": [
+        {
+          "name": "Usługi Wellness",
+          "description": "Wellness",
+          "total_mentioned": 5,
+          "positive": 2,
+          "negative": 3,
+          "neutral": 0,
+          "category_token": "tnS0pHica1yRnFiSmp5fVDl5RXhqTk5eanExw8bQ4qNNpemZhxbAhABkDxHE",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=tnS0pHica1yRnFiSmp5fVDl5RXhqTk5eanExw8bQ4qNNpemZhxbAhABkDxHE&engine=google_hotels_reviews&hl=en&property_token=ChkIk6bL_v_ujvVVGg0vZy8xMWZ4eng3czIzEAE"
+        },
+        {
+          "name": "Spa",
+          "description": "Spa",
+          "total_mentioned": 5,
+          "positive": 2,
+          "negative": 3,
+          "neutral": 0,
+          "category_token": "0CBn_Hica1yRnFiSmp5fVDl5cXBBIgOIAABfLwip",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=0CBn_Hica1yRnFiSmp5fVDl5cXBBIgOIAABfLwip&engine=google_hotels_reviews&hl=en&property_token=ChkIk6bL_v_ujvVVGg0vZy8xMWZ4eng3czIzEAE"
+        },
+        {
+          "name": "Obsługa",
+          "description": "Service",
+          "total_mentioned": 9,
+          "positive": 4,
+          "negative": 4,
+          "neutral": 1,
+          "category_token": "rxgwb3ica1yRnFiSmp5fVDl5eXBqUVlmcirDCv-k4qNNpemJAMPlDOM",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=rxgwb3ica1yRnFiSmp5fVDl5eXBqUVlmcirDCv-k4qNNpemJAMPlDOM&engine=google_hotels_reviews&hl=en&property_token=ChkIk6bL_v_ujvVVGg0vZy8xMWZ4eng3czIzEAE"
+        },
+        {
+          "name": "Obiekt",
+          "description": "Property",
+          "total_mentioned": 7,
+          "positive": 4,
+          "negative": 3,
+          "neutral": 0,
+          "category_token": "DVMSQ3ica1yRnFiSmp5fVDl5RUBRfkFqUUklwzL_pMzU7BIAtwYMLA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DVMSQ3ica1yRnFiSmp5fVDl5RUBRfkFqUUklwzL_pMzU7BIAtwYMLA&engine=google_hotels_reviews&hl=en&property_token=ChkIk6bL_v_ujvVVGg0vZy8xMWZ4eng3czIzEAE"
+        },
+        {
+          "name": "Restauracje",
+          "description": "Food and Beverage",
+          "total_mentioned": 5,
+          "positive": 3,
+          "negative": 2,
+          "neutral": 0,
+          "category_token": "6TON1Hica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqw-qg1OKSxNKixOSsVAB50xEM",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=6TON1Hica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqw-qg1OKSxNKixOSsVAB50xEM&engine=google_hotels_reviews&hl=en&property_token=ChkIk6bL_v_ujvVVGg0vZy8xMWZ4eng3czIzEAE"
+        }
+      ],
+      "amenities": [
+        "Free breakfast",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Indoor pool",
+        "Hot tub",
+        "Air conditioning",
+        "Pet-friendly",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Airport shuttle",
+        "Accessible",
+        "Kid-friendly"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIk6bL_v_ujvVVGg0vZy8xMWZ4eng3czIzEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIk6bL_v_ujvVVGg0vZy8xMWZ4eng3czIzEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "U Zająców. Pokoje Zakopane. Mieszkanie, apartamenty, domek w Zakopanem",
+      "property_token": "ChkIxbz84fqc0vaXARoML2cvMWhjNTA5MXd0EAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChkIxbz84fqc0vaXARoML2cvMWhjNTA5MXd0EAE&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.2859304,
+        "longitude": 19.9966406
+      },
+      "check_in_time": "14:00",
+      "rate_per_night": {
+        "display_price": "251 zł",
+        "extracted_display_price": 251,
+        "lowest": "251 zł",
+        "extracted_lowest": 251
+      },
+      "total_rate": {
+        "display_price": "501 zł",
+        "extracted_display_price": 501,
+        "lowest": "501 zł",
+        "extracted_lowest": 501
+      },
+      "nearby_places": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "6 min"
+            }
+          ]
+        },
+        {
+          "name": "Jaszczurówka",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "6 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 47 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "3 godz. 17 min"
+            }
+          ]
+        },
+        {
+          "name": "Karczma Pod Piórem",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiicmu8PEs4JRYKpMd9hQJyA4cXgPxCgyOkqj5qH8nDPKNSyiqWAN9FNklZGSFIrPm2svzcVQXomz4CJLLzG3T5rpduUpSMFg5R36Xx1FB4fj54keOLkt9LUdlpo3X4yLi8kR2gGw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiicmu8PEs4JRYKpMd9hQJyA4cXgPxCgyOkqj5qH8nDPKNSyiqWAN9FNklZGSFIrPm2svzcVQXomz4CJLLzG3T5rpduUpSMFg5R36Xx1FB4fj54keOLkt9LUdlpo3X4yLi8kR2gGw=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhKxV_YOnWTlcXUF2KONAkFcJNZLKvWRVZfzaU9P5u1DpP0WAtUHcCtnO0kRjbDnXnofcvIZORaqBPy7Ug6Z6UXjBC2RHfSJCXTHCncfR-j-PHVmcngdWz2AuvMHR9kXA9WYhI=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhKxV_YOnWTlcXUF2KONAkFcJNZLKvWRVZfzaU9P5u1DpP0WAtUHcCtnO0kRjbDnXnofcvIZORaqBPy7Ug6Z6UXjBC2RHfSJCXTHCncfR-j-PHVmcngdWz2AuvMHR9kXA9WYhI=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAxI_irimBO5J18iPe0IyZi8WaMZ0gn54HvDoTmSLIYFhO42HIPU-OIdEDTw8NNyMbd3t29bXQQ_rPmFDvzT6fzjOO9_8_EjLw-rv5hocrPybmWjNoKvQRiC4iSQGdZb6nwiGerO8J_E3mwQWP7kvyYWJBrPNPzhb1U8P42DRpe3dEaf4c0NNtobw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/6c/82/6c8295f463167c845a95554603c3c231aaac60eb.JPEG"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgkD0WQEde0br0KtxKUMmK_-jbBKDIZUCz17ff8Pd9HmEk3xWwtQnvvo3Bvd3i-l3wt1jsmPGrcMPN9VRg5lnk4bU5i-QdvG31mpDLlq9tbtb_Ea8w6LpQWc2p3JmtCb2iE9218Xg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgkD0WQEde0br0KtxKUMmK_-jbBKDIZUCz17ff8Pd9HmEk3xWwtQnvvo3Bvd3i-l3wt1jsmPGrcMPN9VRg5lnk4bU5i-QdvG31mpDLlq9tbtb_Ea8w6LpQWc2p3JmtCb2iE9218Xg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAzFjMYr9dvDElzkKZO6gkmRD9bbLhmksZSC15IFjhsu59gz0PRbQz1uCGMpx43u8gHSymKe5XDN53a7ix9xgr8QxSIqvnCzrcoLVfVB8l1yCneKB-stJWX7d8ilbiuvr6BoxTyFdf9Lm7eiQJ6JeBq790V8lqeA9QMi8VDNZfKwRAaNeA0KrM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard_bluecom/Ul4Q71XUYidBUybAH1LaqFKyuYEwI84O4GTdqUKQDMTjivdbQQYyhH0HyT6UMk3Br6m477u6UTUByleBCQrfeylhoouB-JMwat1HEPYnh2fai66HJSSKC3RaoaOSfPdX.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRACoQQZOTqTZLeF8qBP7QaGdVLZErUTONRf9WzGw7NZcKdgbil3Z6uAnbY5vff6-rs7oCzqmO_TmYx1iWhHiIi4u8yiApowUl2943VR4L5xog5vRlUaD1vDVQDAq4AP_rFk12AsqlsMiwl-7Z7QCinjGjHrQdA1e5Fn-2cJU70HQTjzJcft9ItYR=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard_bluecom/Ul4Q71XUYidBUw-RZ8ONJ1g5mmL2NBqF0baGBTUh73GrQzrSivNrRPrKJ2NSPdGl21zYU6VneyBiiGE6u0_IpWb_c8bWx5Uvd9DzxAL7am8dPlylu7Vehwp0e3n0j08g.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABr1W-Ng3dCJXrZBsy17sBb4510JTjg-8aOP4TudaDgz4h5dl0NsjsW--WRs6eMVR2Rjm3wWCBsX5ZeHA1rIjRyeRD12m9wShga_2zYH-Knz4xk53SS8w4qrV7XL8mI5XOjhWLQQy8pugDMy4qlQIe9QLIKTWNJFQCeNGjVX3DaP3wX2q9o9Hzm1A=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard_bluecom/Ul4Q71XUYidBUxmp7aJAfQKCRM3I8bM5qN2M2m6oXLLL1CjTropfl4f_EqENrGmi2PKD9W5iaxzKuObyP3fcOpq_xjJmbj9Vc_q00N9gkSQa1OdCI5gyAet-jTkziRpS.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABjKmLzgiVb1yRiWmS2K14T-dkj9D3wnjRgblVwMSc4X4FPIH6Ink0PMGkyx1nn7EWh_ViNMiW9Q5y7POi4KuJWTcYckBJz2l02XuBAYarTIaw5R44rT3GARThwgZ0sXKcGlQ6ddejrmUUVwHZcGdfBDyfXgMrEtjAFbKOsSroyzkwle7q570V8yQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard_bluecom/Ul4Q71XUYidBU5pJtSgHkJr4cTczl5YV87Rv0Psn-QMRziS4HLAvP7bQ9aZ_8SUOoU_lyyIj7OVYVRiDyOKjE4_YdJSZdnQ3kAHz_TNrXa7C7KnwiWAZpkXvfMlcwO1l.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAB1WPpZgEJcALAenOo-HbBPcj1Nx8i0iHsimnr8u6Mxqat8BnvQQ1VJ-hTZSVNxqWryVX-zB7RyRLSe-hJx34NhrTomLoA4h_vtfiIZ64GAaCKQDmlbU3t7KiQoEXpcWX01fT1upjSTAyJzjYw-MdEtfYrEJ726ThAaFdqNaPpzlg5l6Hf3Ai-l0Q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://xx.bstatic.com/xdata/w/hotel/840x460_watermarked_standard_bluecom/Ul4Q71XUYidBU02mf6MhG32xjL9llniPjUbeC10hQ8OTeMQCHlvvUauv0Lpmco8_sZmQLYv3f-1QDUG2UGEY_vGgfFbpMhS-fz2P6L9diMpnd1peE-srCU-IqVtgBFND.jpg"
+        }
+      ],
+      "overall_rating": 4.6,
+      "reviews": 124,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 93
+        },
+        {
+          "stars": 4,
+          "count": 17
+        },
+        {
+          "stars": 3,
+          "count": 8
+        },
+        {
+          "stars": 2,
+          "count": 3
+        },
+        {
+          "stars": 1,
+          "count": 3
+        }
+      ],
+      "location_rating": 4.2,
+      "amenities": [
+        "Free Wi-Fi",
+        "Free parking",
+        "Kid-friendly"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIxbz84fqc0vaXARoML2cvMWhjNTA5MXd0EAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIxbz84fqc0vaXARoML2cvMWhjNTA5MXd0EAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Domki z Widokiem",
+      "description": "Bezpretensjonalne drewniane domki z aneksem kuchennym, a także balkonem i tarasem z widokiem na góry.",
+      "link": "http://domkizwidokiem.eu/",
+      "property_token": "ChkIu4yIvoqR5eJwGg0vZy8xMWMxdmhxNmh4EAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChkIu4yIvoqR5eJwGg0vZy8xMWMxdmhxNmh4EAE&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.3239118,
+        "longitude": 19.9826971
+      },
+      "check_in_time": "16:00",
+      "check_out_time": "11:00",
+      "rate_per_night": {
+        "display_price": "575 zł",
+        "extracted_display_price": 575,
+        "lowest": "575 zł",
+        "extracted_lowest": 575
+      },
+      "total_rate": {
+        "display_price": "1150 zł",
+        "extracted_display_price": 1150,
+        "lowest": "1150 zł",
+        "extracted_lowest": 1150
+      },
+      "nearby_places": [
+        {
+          "name": "Ustup Lewiatan",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 39 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "2 godz. 32 min"
+            }
+          ]
+        },
+        {
+          "name": "Góralska Kryjówka Karczma"
+        }
+      ],
+      "hotel_class": "Hotel 3-gwiazdkowy",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADCcNbNeqCErAUHGHzxwuUtlKb_xbOgL_72UdgvyBStz8rAmSuJe1Iymbl6fLCqvHk09uO-aKahnfAiRnVnJwR7jk61tJpox8g8M1TMaKW7owJbIlGjbXgmhKWUZX4bVeYJzQ9OnNYOfKGd281fyZk0XIVRPIG0F73VpStmfBoYnN7qS_lLpBc16Q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max500/263517842.jpg?k=ef062e3bbb9054a67a20ab4955cf3816ddb96d0eb73002ec86b2785852601dd5&o="
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgiVTw1orDUFpQuqUPNjPRgrCHEMmAR6woOSmtKwVxJ30Ij7qQ2LR-9alGwMD-xsk6Js5UvfZ6qQbdp4ocg92Uhn9GK09S8mEKD_8o-XEyv1NzbsBJKId9sv13S3RwlpF70VT74=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgiVTw1orDUFpQuqUPNjPRgrCHEMmAR6woOSmtKwVxJ30Ij7qQ2LR-9alGwMD-xsk6Js5UvfZ6qQbdp4ocg92Uhn9GK09S8mEKD_8o-XEyv1NzbsBJKId9sv13S3RwlpF70VT74=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABl2s-7Yhn0Yv9IAgcdZcamRzYd1gxiW17-23ign_0JGOAf9qlxvk80EB3dGbVQltqleS9flXqitIGsNL0oZPLl37lT3mSpQj51Gp1KohPfMBDnk-higOi6HYnsHVwARqi2kGmD79HAnCzEUNtAiahfEAV2XD_32OQfAmKRh6S1sigKg4Jezy2f=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/19000000/18930000/18928100/18928069/fdc7a755.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPp36W4vHq4cUr6eRBk6ltZw30t1VgXxN_806F11si9-GydhzQM38MSk5IcnJAG52z_Rm8sMUwjaA6m0MYphREvt6ddtCLrNbsGAdo8cDFYN9GuePZXaPCoVeNbwKtqGyS7RnxM6nljDYO=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPp36W4vHq4cUr6eRBk6ltZw30t1VgXxN_806F11si9-GydhzQM38MSk5IcnJAG52z_Rm8sMUwjaA6m0MYphREvt6ddtCLrNbsGAdo8cDFYN9GuePZXaPCoVeNbwKtqGyS7RnxM6nljDYO=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABiNRK-uH2_BXD-kpB7AIHNMP-fOVuegr18fW01Rx3tmL8qSaVdMSMHGLGEJa4PCcetaFwA6QLcFPdMoO2BAAcZBpYPjdB527P9DyXtOX68NRIUcXQ6C3p5We7iyppuXXxok3cBEgYRmx8xane5RvzpgWSHZi7o_JBH2stcWAxxo9KOtwvFI1-kjw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/19000000/18930000/18928100/18928069/87417155.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADqGMNfYZ6y7Rs6dKWKNodFgHIo2OAFXdttczi7eWDx_5S6Q8xPlh_VQgXTNhe9dBzVCjCZwCXAMSZ-KO0ADekj1xumWFsaAKjjHUYuhCtulCOyOHhm0lU2yexORHoUNxWIE-TYaqffvtQeLR2b8XNSIfBOaDXyl08DnfjkS9_M342bT4BlEcnA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/19000000/18930000/18928100/18928069/975bff4c.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAzt_43LYhTx-3AcEBCrEqdYCWE5XjlFa937vE6JvF_lRcSxw7kPmrVoK1H62s87RcCnSkixeWJYB0Zdgk2rq70ZJaxBn5NmlWXRjeEE3BQdJBqOITzMtZQ23ENiYNJ50oqO7c-VD7htn-u69CKBcG6K3FjuVrtHLekrKuRG510FTGm9ZYtRCFl=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/19000000/18930000/18928100/18928069/c7564af0.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIyjZstAtjCfr9OrxeDJu1obOi4IU4SdatNAj7s9UHQp1Q5CbHSXrDNTZwK0XPAp-8iZJ_JcVLjaUCkWK9FMxSzQq8OMGAJk7cMJu0Gc6MKAB7x1_7oCJcERNF-nry8HHSmg8oWVgoZB-8=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIyjZstAtjCfr9OrxeDJu1obOi4IU4SdatNAj7s9UHQp1Q5CbHSXrDNTZwK0XPAp-8iZJ_JcVLjaUCkWK9FMxSzQq8OMGAJk7cMJu0Gc6MKAB7x1_7oCJcERNF-nry8HHSmg8oWVgoZB-8=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAnt-y_SGx38L9JjeFgMTKTKHvoFQo4bNnmUAs3IvmNglsvmxpBtbEckLaBUqL-KfVOk1FCEJ64jg9VPXW_QEQ0KQxytPici3CgAfUXeEdpLUlLuoWn1L0b2Ip0Ui00QTXnhswzNk8FWMMZDGcNNFi3Hj076WtdC8padkjC6R81NoSWzzNlWtm5=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/19000000/18930000/18928100/18928069/e4e8482a.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+        }
+      ],
+      "overall_rating": 4.9,
+      "reviews": 146,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 139
+        },
+        {
+          "stars": 4,
+          "count": 3
+        },
+        {
+          "stars": 3,
+          "count": 1
+        },
+        {
+          "stars": 2,
+          "count": 0
+        },
+        {
+          "stars": 1,
+          "count": 3
+        }
+      ],
+      "location_rating": 4.1,
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Free parking",
+        "Kitchen",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIu4yIvoqR5eJwGg0vZy8xMWMxdmhxNmh4EAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIu4yIvoqR5eJwGg0vZy8xMWMxdmhxNmh4EAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Apartamenty U Bliźniaków",
+      "link": "https://u-blizniakow.bedsandhotels.com/",
+      "property_token": "ChkI96jIyLXrnKE6Gg0vZy8xMXE5NjY2emJtEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChkI96jIyLXrnKE6Gg0vZy8xMXE5NjY2emJtEAE&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.288888199999995,
+        "longitude": 20.0000629
+      },
+      "check_in_time": "15:00",
+      "rate_per_night": {
+        "display_price": "297 zł",
+        "extracted_display_price": 297,
+        "lowest": "297 zł",
+        "extracted_lowest": 297
+      },
+      "total_rate": {
+        "display_price": "594 zł",
+        "extracted_display_price": 594,
+        "lowest": "594 zł",
+        "extracted_lowest": 594
+      },
+      "nearby_places": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "9 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 49 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "3 godz. 21 min"
+            }
+          ]
+        },
+        {
+          "name": "Marzanna i Ryszard Bubka",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "5 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIv9JfQFVu4yg5uKy4AOvwAnUypOvhu_AMvpahX83QqtRTUDw5D0z9P8oXRsW35qQbUPe75iBcsMZAr-t11SZGzxO1GgPxZMrmHix3Sdq4neXvrFiUsg8kGtw8aR1WbGsiwylI=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIv9JfQFVu4yg5uKy4AOvwAnUypOvhu_AMvpahX83QqtRTUDw5D0z9P8oXRsW35qQbUPe75iBcsMZAr-t11SZGzxO1GgPxZMrmHix3Sdq4neXvrFiUsg8kGtw8aR1WbGsiwylI=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wikqz1jX4GBVZlSg926t8HFEy6UT8RTyjo6lGqCqRQUa_1Si88N909zVmezsBhCd9v_k9K0XatJFLpXfxv-H488qWnE3j4dfqEPaeNSS519JKLHNphcRMwZSw-UahtRKD94AFML-g=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wikqz1jX4GBVZlSg926t8HFEy6UT8RTyjo6lGqCqRQUa_1Si88N909zVmezsBhCd9v_k9K0XatJFLpXfxv-H488qWnE3j4dfqEPaeNSS519JKLHNphcRMwZSw-UahtRKD94AFML-g=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiDLFsxYCr7z5YNSfgwSTrF9SRqH2NkQYHK4CmMqazG7gnR8pE2ujTmo7Smq8a9DlEmx0IZ7VSGEA8trqCJ6Wh1uyeWWfHrKtDIuk2tTe0iGlrCpRhLhwwyyV7oSI7LPH5HvNvO=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiDLFsxYCr7z5YNSfgwSTrF9SRqH2NkQYHK4CmMqazG7gnR8pE2ujTmo7Smq8a9DlEmx0IZ7VSGEA8trqCJ6Wh1uyeWWfHrKtDIuk2tTe0iGlrCpRhLhwwyyV7oSI7LPH5HvNvO=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhXkrouTlaTj-eQx0VrgtcJPkdz2HJXVDfuwYpsJyeaugYNSFstPfnbsBJ5ILIAwwuqQiLjboJCTT4zBlIa_dl0IGQv3t_oJyHF6N40axS6OmwaUIkY-Dcg0tFZ26eFJWzdG3x=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhXkrouTlaTj-eQx0VrgtcJPkdz2HJXVDfuwYpsJyeaugYNSFstPfnbsBJ5ILIAwwuqQiLjboJCTT4zBlIa_dl0IGQv3t_oJyHF6N40axS6OmwaUIkY-Dcg0tFZ26eFJWzdG3x=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiI4Zi_nk1c21bXsklJRoz6aWkktRp_AAhJn2mZAdnZFBLeDMMs0R4ajWjjywlKKYMCOu_y1T-Tkih-35TsCoFcM5mgd64SnEai6CgMlQR366Oh-5mlslaqVly8n2SXzY7Kj4saPA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiI4Zi_nk1c21bXsklJRoz6aWkktRp_AAhJn2mZAdnZFBLeDMMs0R4ajWjjywlKKYMCOu_y1T-Tkih-35TsCoFcM5mgd64SnEai6CgMlQR366Oh-5mlslaqVly8n2SXzY7Kj4saPA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1I0LlndfaSidCA-AEjmFNjjv4j9ng2GnK4w-Yz6l8u0NzLhg9NGdzREH_MbIyhyTdAyyFL0cW2Fw0EkC8Eoe7RJpBauBPdT_s1H0mnrjnBGlHE2yGXKvNMG93QfMRilyGJVI-=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1I0LlndfaSidCA-AEjmFNjjv4j9ng2GnK4w-Yz6l8u0NzLhg9NGdzREH_MbIyhyTdAyyFL0cW2Fw0EkC8Eoe7RJpBauBPdT_s1H0mnrjnBGlHE2yGXKvNMG93QfMRilyGJVI-=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhniMwHLiGMtlpE_UY3yZ1OeyufM5TY5-QEN-6Ik79DHQkaP4sUQDc1UtaHUvDAGkTBPYdVBo9HBwd6HA1mDPhkZcz-n06BbuKcpd7PsBSffs0vHVWQmvZ6tQijuatsVAEOgaQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhniMwHLiGMtlpE_UY3yZ1OeyufM5TY5-QEN-6Ik79DHQkaP4sUQDc1UtaHUvDAGkTBPYdVBo9HBwd6HA1mDPhkZcz-n06BbuKcpd7PsBSffs0vHVWQmvZ6tQijuatsVAEOgaQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiZugmY3RBCKTMzY-DEhQDcoVpsNh85bQAqa40FZ1g1ee2ly_xGfJhJB_kFn6wEKBlpNOHrm0vlm-H9kjJmbawvS0AHhEuokzLq3XmCouyMfMUOTHdYvCuUyOFfRTIVTxgtLshz=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiZugmY3RBCKTMzY-DEhQDcoVpsNh85bQAqa40FZ1g1ee2ly_xGfJhJB_kFn6wEKBlpNOHrm0vlm-H9kjJmbawvS0AHhEuokzLq3XmCouyMfMUOTHdYvCuUyOFfRTIVTxgtLshz=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1aH58LE6iidApBuJSgmkiQ3ksj2m8Nd6BqnEysMiMP3sqOnH9GCDwRdA3m59LqLVaj7GUMDJiXxOyUe3oVAy-ee1VZWBjGSa6fHIX5iIf1sIuGQk_V_I8_HcHIauZzq_UFj6G=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1aH58LE6iidApBuJSgmkiQ3ksj2m8Nd6BqnEysMiMP3sqOnH9GCDwRdA3m59LqLVaj7GUMDJiXxOyUe3oVAy-ee1VZWBjGSa6fHIX5iIf1sIuGQk_V_I8_HcHIauZzq_UFj6G=s10000"
+        }
+      ],
+      "overall_rating": 4.9,
+      "reviews": 50,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 49
+        },
+        {
+          "stars": 4,
+          "count": 0
+        },
+        {
+          "stars": 3,
+          "count": 0
+        },
+        {
+          "stars": 2,
+          "count": 0
+        },
+        {
+          "stars": 1,
+          "count": 1
+        }
+      ],
+      "location_rating": 3.8,
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI96jIyLXrnKE6Gg0vZy8xMXE5NjY2emJtEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI96jIyLXrnKE6Gg0vZy8xMXE5NjY2emJtEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Willa Marysieńka",
+      "description": "W ofercie znajdują się pokoje z centralnym ogrzewaniem. Pokoje dysponują łóżkiem typu queen size oraz sofą. Do …",
+      "property_token": "ChoIstT_t5yko7mXARoNL2cvMTFiNzQ1djcwMhAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChoIstT_t5yko7mXARoNL2cvMTFiNzQ1djcwMhAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.2890562,
+        "longitude": 20.015137199999998
+      },
+      "rate_per_night": {
+        "display_price": "177 zł",
+        "extracted_display_price": 177,
+        "lowest": "177 zł",
+        "extracted_lowest": 177
+      },
+      "total_rate": {
+        "display_price": "353 zł",
+        "extracted_display_price": 353,
+        "lowest": "353 zł",
+        "extracted_lowest": 353
+      },
+      "nearby_places": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "10 min"
+            }
+          ]
+        },
+        {
+          "name": "Cyrhla",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 46 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "3 godz. 19 min"
+            }
+          ]
+        },
+        {
+          "name": "Gazdowo Kuźnia"
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WienyfrG0wBqS_I6AiQY4vlregP5f3P4j1Ltf5VcGEfpDQ4Tl4BJ4jYOM-QWFttFzqSPpZv7XgXSlPx7Slow1xZTQOnmwd0U8CmM9QGjuF-n2Hl3MaSPp6g7TbzvVkaK1zE_NQ4=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WienyfrG0wBqS_I6AiQY4vlregP5f3P4j1Ltf5VcGEfpDQ4Tl4BJ4jYOM-QWFttFzqSPpZv7XgXSlPx7Slow1xZTQOnmwd0U8CmM9QGjuF-n2Hl3MaSPp6g7TbzvVkaK1zE_NQ4=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDGZaxssbs4PlzKWNPG9ET3nHlQAv47DFrms6CyOKxDUHSzjjw0MSEQJZtVJJlyJ50lQ_LOT0lighJbj8XYvcyqKylU3PtFeVdCSYJiNwh47-5XBpfq0FJBHCWLXDqU3UxDuTP=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDGZaxssbs4PlzKWNPG9ET3nHlQAv47DFrms6CyOKxDUHSzjjw0MSEQJZtVJJlyJ50lQ_LOT0lighJbj8XYvcyqKylU3PtFeVdCSYJiNwh47-5XBpfq0FJBHCWLXDqU3UxDuTP=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjnKg52JXONgkekoxv9fL9yJPZgHO65QgLOBEwi8fFnDxbQA9rR_jHLpDWn7srnSTPfv8R-tHJWIs97m_oSdInEiUAPhifRiy9CGOd9CBGFWfOEKBj9CLvEso53BgtrCWFOjiv8=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjnKg52JXONgkekoxv9fL9yJPZgHO65QgLOBEwi8fFnDxbQA9rR_jHLpDWn7srnSTPfv8R-tHJWIs97m_oSdInEiUAPhifRiy9CGOd9CBGFWfOEKBj9CLvEso53BgtrCWFOjiv8=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABk6mjy_SoBZvc_Hjilyd-JHJmNswpt8kK6XhNGYZoR4yPE1YV9ZlnPDLwxDC6w2z7UJjMCPqIrzaYq-MjehBYVfWaQqEYJyzfDaYqvEoVN1qSSk2qo4vjE6sgdGx4j1DaOKqdf__6m0bvND0QIZMla7yDUfjBUTmNIlaqI7k8IZuDwwS4u9l-H=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/70/7b/707b334b18d3353477da9e2309eed3347e15498f.jpeg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPZpbbSuT-ZMKoLWEvXLu7YYRL3kj9--b0MARmkthxEuLaPNL87bpBZyNxM92L2zzeg-LlB2JB10k-sRjudfuv0EBGoyIYSZRr4ehgEouoiB8SWqW-AbO6OdYUlXGOpRYU-HFMkg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPZpbbSuT-ZMKoLWEvXLu7YYRL3kj9--b0MARmkthxEuLaPNL87bpBZyNxM92L2zzeg-LlB2JB10k-sRjudfuv0EBGoyIYSZRr4ehgEouoiB8SWqW-AbO6OdYUlXGOpRYU-HFMkg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-yQMnP78gCnqMKSpPMoPkBcmxvZhUyU1L4kWXpAKGsjFAclWU6bVCWIqlyT9wssgJxvo3R37EczXKwlMcQs4jiWpgziqIXsNO-QqweKhwQaBr6MidL1JLiJDg8_yPHJf_B3UD=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-yQMnP78gCnqMKSpPMoPkBcmxvZhUyU1L4kWXpAKGsjFAclWU6bVCWIqlyT9wssgJxvo3R37EczXKwlMcQs4jiWpgziqIXsNO-QqweKhwQaBr6MidL1JLiJDg8_yPHJf_B3UD=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgj0Nv6zZB6Yr21d8Kh2lWU6LYoygoingjZd55LUgb5Fg511aeTGnGJTj-NzFmkBzlB287j2giqfYZm2FJss3lh1wkWGXG-qwSFXsFC3R4_EmkPv2ezVXKZDWkF-OqXalbq0ec7Dw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgj0Nv6zZB6Yr21d8Kh2lWU6LYoygoingjZd55LUgb5Fg511aeTGnGJTj-NzFmkBzlB287j2giqfYZm2FJss3lh1wkWGXG-qwSFXsFC3R4_EmkPv2ezVXKZDWkF-OqXalbq0ec7Dw=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADabCP4DEfFvXTB9-udQ-fduB-Fh1jti1AODO_o2hgkGDmunLTTgJzsooB_h1nEGuhlDInkb_X3L2ZggdMQJgJQhjt0weDCU4KdDA0FqssYhKZGZhtMeZUbblxgF7_smVT6RKrACataWejsJqTElU6PhA0KftU3Lj8_iWgj20sidi3kRrg_1bEd=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.ostrovok.ru/t/1024x768/content/f3/b0/f3b0df2474cc6879c5ddf3047c7e168abe22b2dd.jpeg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABYUw82Dx_-Jnx06iynobabNVIzNZhlS3LG1tOkZw1Fz49kaSpjsX8q0j3tqIUdoE29jIJHY55dIBA3_3iT2xsxtkKlOVvWmVHXtX4OTV7bW9xUDIwqq6V2cBlqVG8lhkJYz1KlSWhqQUzD13DSDR71y3GUURZbGUTk_XBhyDFI0GWog8i-YNfY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.ostrovok.ru/t/1024x768/content/ca/57/ca57a34ed42a47ca1f2876f37e881731262f5085.jpeg"
+        }
+      ],
+      "overall_rating": 4.8,
+      "reviews": 267,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 234
+        },
+        {
+          "stars": 4,
+          "count": 20
+        },
+        {
+          "stars": 3,
+          "count": 9
+        },
+        {
+          "stars": 2,
+          "count": 2
+        },
+        {
+          "stars": 1,
+          "count": 2
+        }
+      ],
+      "location_rating": 3.7,
+      "amenities": [
+        "Free Wi-Fi",
+        "Free parking"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIstT_t5yko7mXARoNL2cvMTFiNzQ1djcwMhAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIstT_t5yko7mXARoNL2cvMTFiNzQ1djcwMhAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Rezydencja Górski Dworek - Apartamenty na Gubałówce",
+      "description": "Przytulne apartamenty i domki, niektóre z balkonem i widokiem na góry, w wysokiej klasy hotelu z sauną.",
+      "link": "https://gorskidworek.pl/",
+      "property_token": "ChgI9brktd2kwN-tARoLL2cvMXR4NG4yZ2cQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChgI9brktd2kwN-tARoLL2cvMXR4NG4yZ2cQAQ&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.3032957,
+        "longitude": 19.918022
+      },
+      "check_in_time": "16:00",
+      "check_out_time": "11:00",
+      "rate_per_night": {
+        "display_price": "370 zł",
+        "extracted_display_price": 370,
+        "lowest": "370 zł",
+        "extracted_lowest": 370
+      },
+      "total_rate": {
+        "display_price": "740 zł",
+        "extracted_display_price": 740,
+        "lowest": "740 zł",
+        "extracted_lowest": 740
+      },
+      "nearby_places": [
+        {
+          "name": "Kościelisko Butorowy",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "8 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 53 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "3 godz. 4 min"
+            }
+          ]
+        },
+        {
+          "name": "Karczma & Noclegi HONIELNIK",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhmWbpzHLia0GbChpdom0v-dC_FRLVFMihK39mRm0c_3hEGdKWswL-NlsDRzTulA0IA6PvDs3D6RfpYJwajuqpqGKH2RinrroAAjj-PN_1CtkOCWGIPZUfK9Hr27QfPAw-mBSJj=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhmWbpzHLia0GbChpdom0v-dC_FRLVFMihK39mRm0c_3hEGdKWswL-NlsDRzTulA0IA6PvDs3D6RfpYJwajuqpqGKH2RinrroAAjj-PN_1CtkOCWGIPZUfK9Hr27QfPAw-mBSJj=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhySk7G1e5ycFgGAUJdwA6GLQ6Vh8J7eLWgc_1XUH-tn7h2sugbDaTrxrIYvijSRsIKVWFH5J91GSBUurcak0qPhoppZWMToK0S3GIphGf4VFogAehQl-yFEYFE6qwxZgzDDdGX=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhySk7G1e5ycFgGAUJdwA6GLQ6Vh8J7eLWgc_1XUH-tn7h2sugbDaTrxrIYvijSRsIKVWFH5J91GSBUurcak0qPhoppZWMToK0S3GIphGf4VFogAehQl-yFEYFE6qwxZgzDDdGX=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WheV0X0P27PH1wF4Po7eD7dKe8Q3wxGAUtIc9JSzaeeOxeHnbRfyTTFK46F7RZJqoZSaBN4qmGlTBW_oruH5-Uk2Oa9WjpOY8YbT_8bKWypGktXNJBiuFUF6vlp9kmW--qSaZRBQQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WheV0X0P27PH1wF4Po7eD7dKe8Q3wxGAUtIc9JSzaeeOxeHnbRfyTTFK46F7RZJqoZSaBN4qmGlTBW_oruH5-Uk2Oa9WjpOY8YbT_8bKWypGktXNJBiuFUF6vlp9kmW--qSaZRBQQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi4p338Nr6dJ9gla8c5MK_rAAxb5ccmmzes2Zexglwj6AxzAeCWl_SiXNnYEnrw0tfOhctHhQ3Bfr-ax9xlTMorwwGtfrOvi8uotawG4nMBPk3CWOQ1oOCQdHquWfVScvXwhWXz=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi4p338Nr6dJ9gla8c5MK_rAAxb5ccmmzes2Zexglwj6AxzAeCWl_SiXNnYEnrw0tfOhctHhQ3Bfr-ax9xlTMorwwGtfrOvi8uotawG4nMBPk3CWOQ1oOCQdHquWfVScvXwhWXz=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvKLx51jMKmDFZTf3vUfRqmOjK-zGsvcKeqfBq2xEiOSvJljK02EqPks59uoU5GLMTRzOBdkUdfFpCVJmPTMNssr0f3DdAQtINYeL-4IJ0g6HnRI934I_KIbkTYjyg_7C9guE=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvKLx51jMKmDFZTf3vUfRqmOjK-zGsvcKeqfBq2xEiOSvJljK02EqPks59uoU5GLMTRzOBdkUdfFpCVJmPTMNssr0f3DdAQtINYeL-4IJ0g6HnRI934I_KIbkTYjyg_7C9guE=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whi2vRidYv8g1PY2lwj1vGS6-Zz09P1KU9cu5q1sNDvsb8aN1A87Bn2SjLmsH6swMu_Qh0PiR-bUDVNRil7-i4WIaTRRKKGaPekyr4GT48i6w4PsYTPxX4MHSPYbbI2Qh_tDng=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whi2vRidYv8g1PY2lwj1vGS6-Zz09P1KU9cu5q1sNDvsb8aN1A87Bn2SjLmsH6swMu_Qh0PiR-bUDVNRil7-i4WIaTRRKKGaPekyr4GT48i6w4PsYTPxX4MHSPYbbI2Qh_tDng=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wha7tSSnT2RH9a17ubYhyjoutQmc5FC38slOw0IiRtizOin2OeKtxdwfV4cCttUKnT9PmhNi6plSrTIhE1_6vAk1wt-Wdya36Fi1jv9o4XbrQn091oekCS8I9ZNwMIV5kN23QqGQg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wha7tSSnT2RH9a17ubYhyjoutQmc5FC38slOw0IiRtizOin2OeKtxdwfV4cCttUKnT9PmhNi6plSrTIhE1_6vAk1wt-Wdya36Fi1jv9o4XbrQn091oekCS8I9ZNwMIV5kN23QqGQg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAb7B6IpaFs9ri62t3561nYLVVftDdURqBN3o-WKoTu8bA-8T6H8afVTO0PmRzxo8D89-raRnQm_1mMvAHurhyVSosBuXELamdZ_Jbv9x7Spm5tGBMX6XmF8a6-XSup0oCKZjipS7RpuL_f-ixeIAmsC88U7nXsyMJWmNu9tk3PA7ABQ9jAnrVO=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/d5/f6/ce/gorski-dworek.jpg?w=1900&h=1300&s=1"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh_7Uvqxzhi3aCM6FTjuIFC19ExcfagOwrvT_nBpizFdyAjCJur1Uw8f1oCl-TtkBEqOIRjFtWe6tIraUYfmmaYzVwGVrVxXZ_iAcdVTUY6SSyuXvbWJNzd6H_iqYUXt8DVniuD=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh_7Uvqxzhi3aCM6FTjuIFC19ExcfagOwrvT_nBpizFdyAjCJur1Uw8f1oCl-TtkBEqOIRjFtWe6tIraUYfmmaYzVwGVrVxXZ_iAcdVTUY6SSyuXvbWJNzd6H_iqYUXt8DVniuD=s10000"
+        }
+      ],
+      "overall_rating": 4.9,
+      "reviews": 257,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 243
+        },
+        {
+          "stars": 4,
+          "count": 7
+        },
+        {
+          "stars": 3,
+          "count": 7
+        },
+        {
+          "stars": 2,
+          "count": 0
+        },
+        {
+          "stars": 1,
+          "count": 0
+        }
+      ],
+      "location_rating": 3.8,
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Free parking",
+        "Kitchen",
+        "Kid-friendly"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgI9brktd2kwN-tARoLL2cvMXR4NG4yZ2cQAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgI9brktd2kwN-tARoLL2cvMXR4NG4yZ2cQAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "Domek Gubałówka",
+      "link": "https://domekgubalowka.pl/",
+      "property_token": "ChkI_NOM6cuRoNAbGg0vZy8xMXdudHozMGc0EAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChkI_NOM6cuRoNAbGg0vZy8xMXdudHozMGc0EAE&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.3219236,
+        "longitude": 19.950125699999997
+      },
+      "check_in_time": "15:00",
+      "rate_per_night": {
+        "display_price": "544 zł",
+        "extracted_display_price": 544,
+        "lowest": "544 zł",
+        "extracted_lowest": 544
+      },
+      "total_rate": {
+        "display_price": "1089 zł",
+        "extracted_display_price": 1089,
+        "lowest": "1089 zł",
+        "extracted_lowest": 1089
+      },
+      "nearby_places": [
+        {
+          "name": "Gubałówka",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Zakopane Furmanowa II dwustronny",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "3 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 41 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "3 godz. 17 min"
+            }
+          ]
+        },
+        {
+          "name": "Góralska Kryjówka Karczma"
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADlhd8qlB2E6mKxX5jxqn44ArNvrW-jLodDHxyov0z9XbR-VRwyxKj4koUWNi5ogK6WsbD3m_SVLOBPbzt_e73LEnf5Wn5JEdN_5TseUNYgFtD4LCRIb5xvkUX7Z0Zb2-h2PCgL-vBR-7TemZxlf3hVXsELhGLkveHd5GeV0-R32EyIce816f6d=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/66000000/65310000/65301600/65301595/f3b6595c.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgivtD3vGiYnrevIdcQX6ybhe3HvHIfzvJGQdR6dwMwjbIlDls4VOlCG-gxbcEwmWzio8EJaoKPEysHcuVv9YZ9rp9PssYvEin93qGxGdPKNzvnp8zF-9HWfhUse4XNB81Z6zE=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgivtD3vGiYnrevIdcQX6ybhe3HvHIfzvJGQdR6dwMwjbIlDls4VOlCG-gxbcEwmWzio8EJaoKPEysHcuVv9YZ9rp9PssYvEin93qGxGdPKNzvnp8zF-9HWfhUse4XNB81Z6zE=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIYUWWgpGAlJUOD3_rveYX18OHXuUZiE2pWYpZcu7-uThADzIgN_vcnm43kFfqfu3j3ia0PcP8hXJ0eqFd9ybI3SEXHQsIH_apa3-u_mttC3ctp44bWvhZmoKoLFoeAUYZmjS5aQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIYUWWgpGAlJUOD3_rveYX18OHXuUZiE2pWYpZcu7-uThADzIgN_vcnm43kFfqfu3j3ia0PcP8hXJ0eqFd9ybI3SEXHQsIH_apa3-u_mttC3ctp44bWvhZmoKoLFoeAUYZmjS5aQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhPy9p9EkqgmvbeMTRaEXrNildisC3F7wmX_MIQA-4fFLbEm1ZziTL7A-L-XjYHCB9TLGKWsiPw7BwwGyqcUHqok8HMcn0p5GXzstl8epu__tG2fglNZnmBsd7PqRKtkN1uec0k_g=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhPy9p9EkqgmvbeMTRaEXrNildisC3F7wmX_MIQA-4fFLbEm1ZziTL7A-L-XjYHCB9TLGKWsiPw7BwwGyqcUHqok8HMcn0p5GXzstl8epu__tG2fglNZnmBsd7PqRKtkN1uec0k_g=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgQMXWdqMe9POqN5rF3IF6zYWba7JQLavr4VXC1rgVrNWqUL48_vKmHhFNomq3nhMTOKNvQRzn4OpFN9rOxJpglzgNAAuRvIKyatbeYuDoCfZtHy5h1493HUnnvZHMmnkXPQ99uMQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgQMXWdqMe9POqN5rF3IF6zYWba7JQLavr4VXC1rgVrNWqUL48_vKmHhFNomq3nhMTOKNvQRzn4OpFN9rOxJpglzgNAAuRvIKyatbeYuDoCfZtHy5h1493HUnnvZHMmnkXPQ99uMQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABgWlK92wj7JPCJrePvnbtnM-jVca2_aE10JGNOK2UXPZwCAOH0e9q-wmlv7NLTwwn_Z7xcm44eIY-fMcnCzsgSLup3MAopJQQpMP4phT2lpsF4555UTxhwehro42udYA2skyIdnk_u7DMDTyhWKDlzej9cTOqoXE_Xjmbj70p8yLq88aUP15wSiw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/66000000/65310000/65301600/65301595/eebc28fa.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi8f8QQLZoiF8LMDLFYhA4A-kbGfHz3ftvj0E2j2LF3mWj3uaee-FJaixtS_YV-Vu6T-boooyyVd8sP7O5LoJpax1WQNVGV0oAzZ55ZXBSjKVMi5Md9iDaUbA0mOi5OuIml07_T=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi8f8QQLZoiF8LMDLFYhA4A-kbGfHz3ftvj0E2j2LF3mWj3uaee-FJaixtS_YV-Vu6T-boooyyVd8sP7O5LoJpax1WQNVGV0oAzZ55ZXBSjKVMi5Md9iDaUbA0mOi5OuIml07_T=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgc4F3wxqZixZuRU2tdCyRdHjztbHbWeb4jQGSunhXGDl0qRhNpArDUP-EYZgL4gbaOcN32Xr-loe7YIW92ABvFyyukJkokIRuwHdXUmiaDVywnIehH2vXyb7JLzbA5yjVZb7jk-Q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgc4F3wxqZixZuRU2tdCyRdHjztbHbWeb4jQGSunhXGDl0qRhNpArDUP-EYZgL4gbaOcN32Xr-loe7YIW92ABvFyyukJkokIRuwHdXUmiaDVywnIehH2vXyb7JLzbA5yjVZb7jk-Q=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgfMCAbg-sSwlrofmXKZHg6JyKktjR336bnpzKAIE0cXg8QATGaGQmqCbGGOqqAPD1X1nSYQcX_nc_qN7l5Jaxe7WPxHHLsBu2gHcfaeClZ5oADluZ85b5DIE4L2j1ssx0ntkuL=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgfMCAbg-sSwlrofmXKZHg6JyKktjR336bnpzKAIE0cXg8QATGaGQmqCbGGOqqAPD1X1nSYQcX_nc_qN7l5Jaxe7WPxHHLsBu2gHcfaeClZ5oADluZ85b5DIE4L2j1ssx0ntkuL=s10000"
+        }
+      ],
+      "overall_rating": 5,
+      "reviews": 18,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 18
+        },
+        {
+          "stars": 4,
+          "count": 0
+        },
+        {
+          "stars": 3,
+          "count": 0
+        },
+        {
+          "stars": 2,
+          "count": 0
+        },
+        {
+          "stars": 1,
+          "count": 0
+        }
+      ],
+      "location_rating": 3.5,
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Free parking",
+        "Kitchen"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI_NOM6cuRoNAbGg0vZy8xMXdudHozMGc0EAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI_NOM6cuRoNAbGg0vZy8xMXdudHozMGc0EAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Apartamenty i pokoje Nowita Zakopane",
+      "description": "Przytulne pokoje w funkcjonalnym pensjonacie z parkingiem, placem zabaw i sauną.",
+      "link": "https://www.nowitazakopane.pl/",
+      "property_token": "ChcIuMOgwdTGyclJGgsvZy8xdGRoa2txcRAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChcIuMOgwdTGyclJGgsvZy8xdGRoa2txcRAB&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.2971763,
+        "longitude": 19.9853018
+      },
+      "check_in_time": "15:00",
+      "rate_per_night": {
+        "display_price": "227 zł",
+        "extracted_display_price": 227,
+        "lowest": "227 zł",
+        "extracted_lowest": 227
+      },
+      "total_rate": {
+        "display_price": "453 zł",
+        "extracted_display_price": 453,
+        "lowest": "453 zł",
+        "extracted_lowest": 453
+      },
+      "nearby_places": [
+        {
+          "name": "Tatrzański Park Narodowy",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "6 min"
+            }
+          ]
+        },
+        {
+          "name": "Zakopane Pardałówka 2",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 42 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "3 godz. 1 min"
+            }
+          ]
+        },
+        {
+          "name": "REGINA RESTAURACJA",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "7 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "Hotel 3-gwiazdkowy",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUUoiZIZ57GPObiZ3JHvIiz7w-i04EM7GxNUqI1Tyx71ds5ujl8TyEghdUDUzZiY0KCrtkF9tJv0zQNTi2AEwWlQ76Ufn6ToAYbKf6Hl4xzqGrvjKMgGApz5PWWHclB3OMPWA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUUoiZIZ57GPObiZ3JHvIiz7w-i04EM7GxNUqI1Tyx71ds5ujl8TyEghdUDUzZiY0KCrtkF9tJv0zQNTi2AEwWlQ76Ufn6ToAYbKf6Hl4xzqGrvjKMgGApz5PWWHclB3OMPWA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCOSRkmrdXKUp5buyABhW9sAXPskX20u5QgHoi6vLmev1pWNa0Pruek6dvdjTlaqI3_98xVMv7iMGQ_MaZAKc47469h0ixROzeJ0Jlb8SNFMdR7-Cm1czFRJHeYW_SfAhZmNsk=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCOSRkmrdXKUp5buyABhW9sAXPskX20u5QgHoi6vLmev1pWNa0Pruek6dvdjTlaqI3_98xVMv7iMGQ_MaZAKc47469h0ixROzeJ0Jlb8SNFMdR7-Cm1czFRJHeYW_SfAhZmNsk=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgfVdBjHbTSxwVsNjs5UcOPGd-FXgqzABrykPYX6aJdnCc8PpR9mdpFHLwRP-Dd28U-Du4DiKB9d01oRJ_lHZo9tkpljS2cIHsOAd5H4qDnw4LsbQtRSazbwdVbacYc2hUrvJuH=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgfVdBjHbTSxwVsNjs5UcOPGd-FXgqzABrykPYX6aJdnCc8PpR9mdpFHLwRP-Dd28U-Du4DiKB9d01oRJ_lHZo9tkpljS2cIHsOAd5H4qDnw4LsbQtRSazbwdVbacYc2hUrvJuH=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRACVyav62lLea9GBR4phDRUc142IP6zBueIFptv6D434cz_4dDthiFZsfpmYXMt42IjxvYWUSuEZLeQDxhW2Vs0eHatFzcndi7QPucwfEfV5Cda7e83aBjJxfDzGY_wI8FHRniXdLS-urthoor0vbFtsmtlRkD9hQa-JGkLgYVuzSfKvQjZ9DoRFfQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.ostrovok.ru/t/1024x768/content/e5/d3/e5d325cf2f4e99329453bc7523d0f601a131a522.jpeg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiT1sV7PONm7IYeYPHsTnpQa11mvl2lkUAk6vOPVlG2ge-lSkGzwPVfdBi54nQitPXMYjpwcsZ2l6nSN8KyYyw5heJnXGd1RrGC1Ax4p4W0yw0qjPtjx5QNDWTHm3dHrGwcN6Bd=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiT1sV7PONm7IYeYPHsTnpQa11mvl2lkUAk6vOPVlG2ge-lSkGzwPVfdBi54nQitPXMYjpwcsZ2l6nSN8KyYyw5heJnXGd1RrGC1Ax4p4W0yw0qjPtjx5QNDWTHm3dHrGwcN6Bd=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiACsIT4LZbtl2uPBj2xdh0AqQ2qCdbFuqWRoCDGL1Pa2Dkgl7aRp1-pcK5idx5ynhHLpF6OV_Y5C5VZgAx-B4vnF5fikdMZVqgR76tB2sYn7wnkBnwnKz5Id0q6jvgu8iUu_i0DQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiACsIT4LZbtl2uPBj2xdh0AqQ2qCdbFuqWRoCDGL1Pa2Dkgl7aRp1-pcK5idx5ynhHLpF6OV_Y5C5VZgAx-B4vnF5fikdMZVqgR76tB2sYn7wnkBnwnKz5Id0q6jvgu8iUu_i0DQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjC7Zr2Gz6t3MTPooq4wifRR4nPlbwdOuS_TW5sVzkF8S5CkAzkpvKazgV3ksKxFJDr53njT6X7WSRPrsw3pz98cvgGld2TOmWdnXYf01OvA6FRIXuWC4STjOyHi0ohodmR6AQlmQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjC7Zr2Gz6t3MTPooq4wifRR4nPlbwdOuS_TW5sVzkF8S5CkAzkpvKazgV3ksKxFJDr53njT6X7WSRPrsw3pz98cvgGld2TOmWdnXYf01OvA6FRIXuWC4STjOyHi0ohodmR6AQlmQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9cKEIZTbQblNJ5zzGZAqeHUaTkKhbsHte_Vjs0DVxRm5wx-KjYHcl5eJhuKjtsblHMm7T8OztksGbtFd5d6Ghh6aEvd2UFOSH2mWbHg-duQGKydcrp25IKJFWnFdWYWMNAkc_=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9cKEIZTbQblNJ5zzGZAqeHUaTkKhbsHte_Vjs0DVxRm5wx-KjYHcl5eJhuKjtsblHMm7T8OztksGbtFd5d6Ghh6aEvd2UFOSH2mWbHg-duQGKydcrp25IKJFWnFdWYWMNAkc_=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WipVa6wVVdDfpHc_YV7EhX7ZD0vebdGDalLekqHBXpHc0Eg0S6B0PIO25npunSziuwK0xC-KjSFxobj1ha6hkFfQ9KsCm4irvuB2hp8IFNv9W4CEaKFHQG2pHupVFuuptd-Dt67AvI9HCcJ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WipVa6wVVdDfpHc_YV7EhX7ZD0vebdGDalLekqHBXpHc0Eg0S6B0PIO25npunSziuwK0xC-KjSFxobj1ha6hkFfQ9KsCm4irvuB2hp8IFNv9W4CEaKFHQG2pHupVFuuptd-Dt67AvI9HCcJ=s10000"
+        }
+      ],
+      "overall_rating": 3.9,
+      "reviews": 396,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 217
+        },
+        {
+          "stars": 4,
+          "count": 69
+        },
+        {
+          "stars": 3,
+          "count": 33
+        },
+        {
+          "stars": 2,
+          "count": 13
+        },
+        {
+          "stars": 1,
+          "count": 64
+        }
+      ],
+      "location_rating": 4.2,
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Free parking",
+        "Room service",
+        "Kitchen in some rooms",
+        "Kid-friendly"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcIuMOgwdTGyclJGgsvZy8xdGRoa2txcRAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcIuMOgwdTGyclJGgsvZy8xdGRoa2txcRAB"
+    },
+    {
+      "type": "vacation rental",
+      "name": "Przystanek Krupówki",
+      "link": "https://stays.dogfriendlyretreats.com/hotel/zakopane/przystanek-krupowki",
+      "property_token": "ChoQtbXozuT8kPyuARoNL2cvMTF6ZmI1NDJqMBAC",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChoQtbXozuT8kPyuARoNL2cvMTF6ZmI1NDJqMBAC&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.294612884521484,
+        "longitude": 19.95513153076172
+      },
+      "check_in_time": "16:00",
+      "check_out_time": "11:00",
+      "rate_per_night": {
+        "display_price": "508 zł",
+        "extracted_display_price": 508,
+        "lowest": "508 zł",
+        "extracted_lowest": 508
+      },
+      "total_rate": {
+        "display_price": "1015 zł",
+        "extracted_display_price": 1015,
+        "lowest": "1015 zł",
+        "extracted_lowest": 1015
+      },
+      "prices": [
+        {
+          "source": "Dog Friendly Retreats",
+          "logo": "https://www.gstatic.com/travel-hotels/branding/8968418144165289839.png",
+          "num_guests": 2,
+          "rate_per_night": {
+            "display_price": "508 zł",
+            "extracted_display_price": 508,
+            "lowest": "508 zł",
+            "extracted_lowest": 508
+          }
+        }
+      ],
+      "nearby_places": [
+        {
+          "name": "Aleje 3-go Maja Górne",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 50 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "2 godz. 35 min"
+            }
+          ]
+        },
+        {
+          "name": "Góralska Tradycja",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "5 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADTuPLS151emZwwtonVLBqeyqZ47DBlZQpoJVmfdmyIHcvzwpeHWsIRPhDJ3csMe6DqX3FsTs5q7uNG0tA-akRQIKnjpsCDSID_xFPrJh4HNNMs1Jw49ZiaQL-2WT0JA5ihBHTh7__4bdvdHAt69trhsx5A6HVdmJ36mO36b_jQ2u57JUxEl7JwpA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/514485620.jpg?k=a82488c740a065020c84a6d1a79df68272d2eed5075c560547e67c73efd60386&o=&a=328129"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABOcjW31BgUnxpP_5pIt_KjYjBobgaYlZUVi1WPeWhKuYnTpC818p27G6W6_SG6sliEZQBFUJA-iO5AFkRL9do8pklX5j8mSqFUb8qinAh1amjeikmZj0FLUgjjUcJnfHTp4bm82Lyp8LUUK3iAsD-dqFkpEZ9XlPDffhPjI2HLQfm-v7yHevw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/514485587.jpg?k=8583ffeaf60d7b3c92e27ee2e736548dd1dcffc56ab6b5d6cb098294af5275c6&o=&a=328129"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAuqgsuxsBoIjeIcYZFdysh5xl-MpUlMo2ttk2fsxx2CU2voTKaiyK3gJ2qhZ7w-4mwWbyAranibCoTJL7lg46tNNxG_RWkNsJRWHN3iUtcaKJJHfdAOZAnxWvihdesxJPoXO43ljcTtQtZ0BGIeKQgqHh0M78hNFvpvUQEsXF155_rdRN0BEfY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/514485531.jpg?k=5419d063b0c0ab20aa9da29b32ff48ec2bcad17cd243c3dca09e13d7de08eaed&o=&a=328129"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADozUA7i13ZaTSvN54RKzMIIPBXLeXoDWfiRbkEh32e8e9hO4-Cnfk-8RwHHSq5obQMLYP5RuzJx95aPVZsPia6e4-DsTfdCYzIsvU2ky9UTxS7vuojNRBw-tAIyrAt0L--WHsA-eD-WxMt5AEBlOKS6H5AiRgQADJaml9oNTYhi_QSyZnZWbQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/514485600.jpg?k=afc3bc3fa1f767cbd0a64f4ccd37f588ec399efba6c463a2be9abc1ea1b12277&o=&a=328129"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAD1LgLqskXzIWaiWGJJuqaxt-vWf0vw-dvqFSTlkVYLfhU0M2FIOipW9F3FAQ9Be7D2kqHzwF02BuuRWTpMDDkyZ0EvK740qlgyp6Jj1pD-0TwRGRWX7BtrxyVUfGdxjK4RBmS8VbZcoOQWUJleZ6pNx7_43i25GWMBcYQ5t0qm7m8ft97uLjbtYQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/514485628.jpg?k=0baf4a93a6bb6d5b918660bc57b7ae5c13526756341bf788859aa10c2705d8d1&o=&a=328129"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAmNVN6JBX5DMIBHZOTXGbE9G3g_wrTOS3MZB_C-DV5XYiZrGmfnEfBlh_8QL6Y1iqEKx5NYOIqF9M2gad9C1pyvKOHufMtMGn_aOqY_nbJ9l-CAv52Gp4o86Cf6E6Vr0egl_NfxG_N82X2eHjWJnxpE1vglOZBUMat-hCNHeo1n3e6QSQoMzni5Q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/514485616.jpg?k=d82d039406c7749b79de28bb674b9160d674957d125e4f000db877b9d13d115d&o=&a=328129"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAWETthyrVDGcLkmlcxsvVrF--ESH7WDfvexFJoiBU3Hcrw8eUsZkePct-JIciWPh3Qd9VkVB2jAtkQoZgATtjtwwlZweQbB4B6bwNNqJMlDuPFW_UPIq-ENfRj4fayt3HHZI5Zt4GucEWPqllnYsd3NVlcOlniD0rJCg3xblhUUJMDTTHhzpNDOA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/514485632.jpg?k=0e911842518db69867496019f9e832d2dc52703d9bb7a45ed6e59261301e2cc6&o=&a=328129"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAlypt7UCjV5Eg0dbhQbWO8eHMr_Zq-FbVGf1FVRAV4Y3zP27qcHrhjwef2qA6TW7HSErCRRHzKWSx6vewNIfs8e9JPpH_M2sOWTt-WqiPEE0EG_mo7kKtyYv53smzmRwPkXlrqjtcg3DiI2lxEuteMjpVW_1ji_5_IC-nSm8YdeR_XDAvj2ULW=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/514485636.jpg?k=da071eb1ec308d28f3d38cb8cd944c4fe1844a1e1d7cab08e972fec6aa3a7956&o=&a=328129"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADtCDRfdSIgwKOAZGGpSVp6F2y1WGjuj6eMbyD6m8sbX7ZC3sGIgIguXLLqCkzOgSSXbwg6POERFfmoX3B3B4DQCErAciHpinmT5PqDnNEMar5qLj2jbpu5K6hLZ0JXPajr6LSfDtrZHFl222kfEa2vhp5jjTfVDp5P-Am75j1mvX3zMuvr3jzY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/514485593.jpg?k=d9b172707a51ea81a1a73d59b943ba42229f3e6dc4b9a19ecc16b7eab17ada59&o=&a=328129"
+        }
+      ],
+      "overall_rating": 4.85,
+      "reviews": 97,
+      "location_rating": 5.0,
+      "amenities": [
+        "Przyjazny zwierzętom",
+        "Bezpłatny parking",
+        "Bezpłatne Wi-Fi"
+      ],
+      "essential_info": [
+        "Całe mieszkanie",
+        "Liczba gości: 5"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoQtbXozuT8kPyuARoNL2cvMTF6ZmI1NDJqMBAC",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoQtbXozuT8kPyuARoNL2cvMTF6ZmI1NDJqMBAC"
+    },
+    {
+      "type": "vacation rental",
+      "name": "Stefanka",
+      "property_token": "ChkQwuad-radnedvGg0vZy8xMXgwcDMzM2w4EAI",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&property_token=ChkQwuad-radnedvGg0vZy8xMXgwcDMzM2w4EAI&q=Zakopane",
+      "gps_coordinates": {
+        "latitude": 49.290138244628906,
+        "longitude": 19.978639602661133
+      },
+      "check_in_time": "15:00",
+      "check_out_time": "10:00",
+      "rate_per_night": {
+        "display_price": "167 zł",
+        "extracted_display_price": 167,
+        "lowest": "167 zł",
+        "extracted_lowest": 167
+      },
+      "total_rate": {
+        "display_price": "333 zł",
+        "extracted_display_price": 333,
+        "lowest": "333 zł",
+        "extracted_lowest": 333
+      },
+      "prices": [
+        {
+          "source": "br.Bluepillow.com",
+          "logo": "https://www.gstatic.com/travel-hotels/branding/190ff319-d0fd-4c45-bfc8-bad6f5f395f2.png",
+          "num_guests": 2,
+          "rate_per_night": {
+            "display_price": "167 zł",
+            "extracted_display_price": 167,
+            "lowest": "167 zł",
+            "extracted_lowest": 167
+          }
+        }
+      ],
+      "nearby_places": [
+        {
+          "name": "Zakopane Pardałówka 1",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "4 min"
+            }
+          ]
+        },
+        {
+          "name": "Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków-Balice",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 godz. 44 min"
+            },
+            {
+              "type": "Public transport",
+              "duration": "3 godz. 1 min"
+            }
+          ]
+        },
+        {
+          "name": "REGINA RESTAURACJA",
+          "transportations": [
+            {
+              "type": "Walking",
+              "duration": "8 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADRIABzy7epQGR38LGuvlhah2F5MGYvcQtNW2MnbTK7JwsKlBBtL59O3LunZGNssxurHGJ-YwxkkRphD-rrKIP5zwbejJl_Yz_8CPj7xrWzaFFxeoDFxYkl7YqOMNkzDYXIimc3YVE-RcXy65w97bpzhHG-p28iK0gDZRjNNQWLvpLtmgGVj4LtyA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/101961099.jpg?k=e2b65b9ef3cb83419e454b6e6a369b369b72d7ad9acac7f490ce47630f0a7632&o=&a=1538557"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABVBhUyRaZ34OzkoqkmTIFgLI64us4N1qJw__yxuOethkj9yWxtII-HCNudmqpGRG9MSbqDwpBye8oAUGVW0v9bnbVOMM1hndeVNGfIQfq438Aaz9TT00kaGCSyGf37cVsvO83jCkkbt3foFtn8uGCDMuOYvNAaOBgi3GdtI_gx5nmJBGWdDMg9=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZroeHpCAN7loDCjvRd8VJ8HLpkCfxLun_py__CKXTqoSKSi9uqrfXNnyzOTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Z2b1nwIPEqcX5doOh48WcaYrFWg9PxHTD41ErdDckxtX0HDKmO8hFsvczXcKZe053F4d5oLvgYhqL2eBi4St2MmTSDxHsP9Xof2Za1RxOxJBWhi6b94RReI9RC1MpQVkXQFLNgOuXHQ6omP16JnDWBV8ARCeTfmHIFDuLbvbKN3bpV92514XmcB-WJa7LucDqIU6RySxcr0a"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADq6ngz_gz3JSKq5FnlztGwiWpCO0FGNySpmUzBPsVnp-amAyc5fR_jcM5WeSFHLrPGRlwTAcOWwCQ3yw41_VHiiZSo3otKwuEoVT3f46bFE28shbjCePBEVs9DUEAux9ubxTkyXnZLuFC3amwmwhiGat-P5H1954BcBySRQqwDIphgBgNdQn5NkQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zu7uNhiMQzi8XZzG3cZBEuzv7jlzcEonmrCvLGZf6vZ2HFhJU0OnBMmP8JTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Z2b1nwIPEqcX5doOh48WcaYrFWg9PxHTD41ErdDckxtX0HDKmO8hFsvczXcKZe053F4d5oLvgYhqL2eBi4St2MmTdj155OVvtf2YRWlbAkpkWy-MVcQnU8d3Uw9E8QldSSdgbnSRXXZdtn70yoPAei97BGisQcqWCTjuLbvbKN3bpV92514XmcAk4ljTW8EyWOFREP-k2dAn"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAC57Hq1fr_C7oesx6zHN2q6onBnBgKuSXfBwzJDC7_GwCUFwwjfaitTVjYyuUeaGT1BaAqalHT3iVz5AHmz9hdgsxeWazxXPaH2lWNPbD2-VcYO4musbl2shRlS-jvsy-j-snHaH8CVwSWMMsEclvCIb47vCVR1_b4W07pOjXlXtGv9X85q2y8j=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://static.cupid.travel/hotels/174969720.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAC91Di4hWb-sXM8ceNzVtjq1igLEurgtdsd_mQ2KZ0JeVC2OHMqSJcA__gJfTqkSYSo2SpWJQcws_chPPb6JbTbu0muzjtLyBVKI688etU7VbohADD6MtdxRSZ_bHVzc5jrdPFKO5wWl3wB3qlcJcwqBYER0mun8oXQFJ56HO-gPPBvQzuGZsx6=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZvobmlTcz9EQeLCioQMNK6AzR-Fv2EZH-hguYK9HSraWkAlBp8JGiVlTsCzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Z2b1nwIPEqcX5doOh48WcaYrFWg9PxHTD41ErdDckxtX0HDKmO8hFsvczXcKZe053F4d5oLvgYhqL2eBi4St2MmTe0pt9-hbodSBVGV6Dj1gOCinf8IUVMN0UFVm-QpAVhlLTQuKRmYcgX_5zrX_ZwIIARGsVfu5IHj1PbvbKN3bpV92514XmcDq3bJag21DNoI8yqzCbEXQ"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRADrnnhR26VpJ0-zrUlKsh8FIslSTtrt34iDGWmzocVsT6kZ-qWkoumjrX1V1Qz1nCxKXwhoOlsEOb7Z6jBOXjg1DmbzkMJk6hX8GRw4yUlrDZlR3-5MfMky87qzlT7PbGIt3u-zryt8I9pTw01FDd8XTjk2e0v9A90XhYlXzKm1HqLs08qzPEdAPg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zr56Ihx0ot3oDLQuUd4NV6W_IqnDDOJr6lhX-MKKkmqqZLwxP0-S6CH6_BzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Z2b1nwIPEqcX5doOh48WcaYrFWg9PxHTD41ErdDckxtX0HDKmO8hFsvczXcKZe053F4d5oLvgYhqL2eBi4St2MmTflh18-Mzuc-PU1s8OUlVXyuJDbkqUu5UWzJQ0DldNj5LaAikRgNdlX7cuaPNdxobKnWOWuGHLELtLbvbKN3bpV92514XmcD_Xmk3rA7sqY18zlVXs5eQ"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAChJoUDImVl5kCyUjVIc1x38CeARS4LCnzcHk9b8u3eldWP__il_Jl15JdiDfgieQZsM0zAXqMbgXbW1PcOZfu7ZSObTH4FFN6vZOhsLPpZ3_n2zMTY7LnEhs-oY1pZ7YUvFOWefJBC6JTDmCNETuL3BtEEZlwfHMqW7Ct6MM_7VdhKA1bu5pEI=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZmrO3tRwX3UUqJD2ra5B6tAXMm2HIHa-ouj_GDKPzpZTlKFJR1PDYKnXsOTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Z2b1nwIPEqcX5doOh48WcaYrFWg9PxHTD41ErdDckxtX0HDKmO8hFsvczXcKZe053F4d5oLvgYhqL2eBi4St2MmTf2Zh29ZExuKCVAtwPgNaGjW0e8Iiasd0Uw47_hFPNgNkQyGzU0hYu2Lfxpb7AiQnMxKKX8yLPHH1PbvbKN3bpV92514XmcBWHzhmJM4krTqnM-0UUbGg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAgGDUZ_wXTdnoAwXEyEoT_E0R0UvJZTKaKZJZ4zzNFsAeehyj2GNgZpYGFTpOMrHsEx3I7e6R4ZoKtYWU08O4NuS65JjWeyAcaDWVcpwGuU198Vhow8ZpgH7-3J2hKvZPv4WSEy1TgeFA46MmJ6KLMBFKKOJOxDTekymiHgW8OVxIHvd4dJCCS=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zopu4nAoH9380Nyi1H51xxjnssSDMI5uuuhD6MIP9i-W4KAlT8O_lWmLiOTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Z2b1nwIPEqcX5doOh48WcaYrFWg9PxHTD41ErdDckxtX0HDKmO8hFsvczXcKZe053F4d5oLvgYhqL2eBi4St2MmTYVlp9-hGi_SEUWk5CTwKWx-lYPgTaP5dRDFLpgk4VThmUjGNXXRQtnaAuMTAWQ4FP2ejK-CGElv2PbvbKN3bpV92514XmcDgYpQiTEK9Ig1XcydicPTE"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRACangiIbcvyrxz6HMWmkuUvydvUmm3z3SSUziYCstnqoaQfkxEmLr0tenKUEggDyTbiH_soABk7ccf6cI8zDR57Eh3jIdgGsf_APUUqPn2mCwgYhbGqYTBi4Jq-t2FXS0hezBodjWODpEYV-XhRkRWm_EE5eoGM1BF-X6_MxtympUvoz7kYzG8=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZmISdpj95w0QIHxe1Wb8W8hbH9kDhBOuagxuZEKfF_qSZQy1P6OS5Cm6-PTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Z2b1nwIPEqcX5doOh48WcaYrFWg9PxHTD41ErdDckxtX0HDKmO8hFsvczXcKZe053F4d5oLvgYhqL2eBi4St2MmTTmdTt9FFy-KbUltbFD9kOizRePU_acR5RAhmwjhNNgRgaA-pRXQiiXXk-J_-ah4MMxKwXuGEMEb6E7vbKN3bpV92514XmcAEUIGFLaCX6JGrKZfkhit-"
+        }
+      ],
+      "overall_rating": 4.1083045,
+      "reviews": 578,
+      "location_rating": 4.8,
+      "amenities": [
+        "Przyjazny dzieciom",
+        "Łóżeczko dziecięce",
+        "Wanna z hydromasażem",
+        "Basen kryty",
+        "Kuchnia",
+        "Dla niepalących",
+        "Bezpłatny parking",
+        "Bezpłatne Wi-Fi"
+      ],
+      "excluded_amenities": [
+        "Brak transferu lotniskowego",
+        "Brak basenu odkrytego"
+      ],
+      "health_and_safety": {
+        "groups": [
+          {
+            "title": "Enhanced cleaning",
+            "list": [
+              {
+                "title": "Disinfectant used to clean the property",
+                "available": true
+              }
+            ]
+          },
+          {
+            "title": "Minimized contact",
+            "list": [
+              {
+                "title": "No-contact check-in and check-out",
+                "available": true
+              }
+            ]
+          }
+        ]
+      },
+      "essential_info": [
+        "Cały dom",
+        "Liczba gości: 10",
+        "9 sypialni",
+        "1 łazienka",
+        "1 łóżko"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQwuad-radnedvGg0vZy8xMXgwcDMzM2w4EAI",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQwuad-radnedvGg0vZy8xMXgwcDMzM2w4EAI"
+    }
+  ],
+  "serpapi_pagination": {
+    "current_from": 1,
+    "current_to": 20,
+    "next_page_token": "CBI=",
+    "next": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-15&check_out_date=2027-01-17&children=0&currency=PLN&engine=google_hotels&gl=pl&hl=pl&next_page_token=CBI%3D&q=Zakopane"
+  }
+}
