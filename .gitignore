@@ -1,0 +1,39 @@
+# Zmienne środowiskowe / sekrety (klucze SerpAPI, hasła Postgresa, SMTP)
+.env
+.env.*
+!.env.example
+
+# Dane wolumenów Dockera (Postgres, n8n, Ollama)
+data/
+volumes/
+postgres-data/
+n8n-data/
+ollama-data/
+*.sqlite
+
+# Modele Ollamy (duże pliki binarne)
+*.gguf
+models/
+
+# Python (skrypty SerpAPI)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Logi i pliki tymczasowe
+*.log
+logs/
+tmp/
+*.tmp
+
+# Edytory / system
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
