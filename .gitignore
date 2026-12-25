@@ -3,6 +3,9 @@
 .env.*
 !.env.example
 
+# Claude Code
+.claude/settings.local.json
+
 # Dane wolumenów Dockera (Postgres, n8n, Ollama)
 data/
 volumes/
