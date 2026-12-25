@@ -107,9 +107,7 @@ class HotelSearchParams:
         return params
 
 
-def search_hotels(
-    params: HotelSearchParams, api_key: str, timeout: float = 30
-) -> dict[str, Any]:
+def search_hotels(params: HotelSearchParams, api_key: str, timeout: float = 30) -> dict[str, Any]:
     """Wykonuje jedno zapytanie do Google Hotels i zwraca surową odpowiedź."""
     client = serpapi.Client(api_key=api_key, timeout=timeout)
     try:
@@ -129,9 +127,7 @@ def _slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:40] or "query"
 
 
-def save_raw(
-    response: dict[str, Any], params: HotelSearchParams, out_dir: Path
-) -> Path:
+def save_raw(response: dict[str, Any], params: HotelSearchParams, out_dir: Path) -> Path:
     """Zapisuje surową odpowiedź do pliku JSON i zwraca jego ścieżkę."""
     out_dir.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%dT%H%M%S")
@@ -156,9 +152,7 @@ def _build_parser() -> argparse.ArgumentParser:
     p.add_argument("--check-in", required=True, type=date.fromisoformat, help="YYYY-MM-DD")
     p.add_argument("--check-out", required=True, type=date.fromisoformat, help="YYYY-MM-DD")
     p.add_argument("--adults", type=int, default=2)
-    p.add_argument(
-        "--children-ages", type=_int_list, default=(), help="Wiek dzieci, np. 5,8"
-    )
+    p.add_argument("--children-ages", type=_int_list, default=(), help="Wiek dzieci, np. 5,8")
     p.add_argument("--currency", default="PLN")
     p.add_argument("--gl", default="pl", help="Kod kraju Google")
     p.add_argument("--hl", default="pl", help="Język wyników")

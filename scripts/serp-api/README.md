@@ -8,6 +8,8 @@ Pobiera oferty z Google Hotels przez [SerpApi](https://serpapi.com/google-hotels
 cd scripts/serp-api
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
+# narzędzia deweloperskie (ruff, mypy, używane przez hooki Claude):
+.venv/bin/pip install -r requirements-dev.txt
 ```
 
 Klucz API ustaw w `.env` w korzeniu repozytorium jako `SERP_API_KEY` (wzór w `.env.example`).

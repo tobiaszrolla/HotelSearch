@@ -102,3 +102,4 @@ Każda strona ma 20 wyników. Następną pobiera się, przekazując `serpapi_pag
 ## Historia zmian
 
 - 2026-12-25: pierwsza wersja skryptu (`HotelSearchParams`, `search_hotels`, zapis surowego JSON, CLI) i próbka odpowiedzi.
+- 2026-12-25: kod sformatowany ruffem (linia 100 znaków); dodane `requirements-dev.txt` z ruff i mypy.
