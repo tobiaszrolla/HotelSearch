@@ -103,3 +103,4 @@ Każda strona ma 20 wyników. Następną pobiera się, przekazując `serpapi_pag
 
 - 2026-12-25: pierwsza wersja skryptu (`HotelSearchParams`, `search_hotels`, zapis surowego JSON, CLI) i próbka odpowiedzi.
 - 2026-12-25: kod sformatowany ruffem (linia 100 znaków); dodane `requirements-dev.txt` z ruff i mypy.
+- 2026-12-26: poprawka w `search_hotels`: błąd połączenia i timeout obsługiwane przed `HTTPError`, bo w serpapi `HTTPConnectionError` dziedziczy po `HTTPError` (wcześniej dawało to komunikat „SerpApi HTTP -1: None”).

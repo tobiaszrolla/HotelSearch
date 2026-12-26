@@ -112,10 +112,11 @@ def search_hotels(params: HotelSearchParams, api_key: str, timeout: float = 30) 
     client = serpapi.Client(api_key=api_key, timeout=timeout)
     try:
         results = client.search(params.to_api_params())
+    # HTTPConnectionError dziedziczy po HTTPError, więc musi być obsłużony wcześniej.
+    except (serpapi.HTTPConnectionError, serpapi.TimeoutError) as exc:
+        raise HotelSearchError(f"Brak połączenia z SerpApi: {type(exc).__name__}") from exc
     except serpapi.HTTPError as exc:
         raise HotelSearchError(f"SerpApi HTTP {exc.status_code}: {exc.error}") from exc
-    except (serpapi.HTTPConnectionError, serpapi.TimeoutError) as exc:
-        raise HotelSearchError(f"Brak połączenia z SerpApi: {exc}") from exc
 
     response: dict[str, Any] = results.as_dict()
     if "error" in response:
