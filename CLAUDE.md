@@ -26,6 +26,7 @@ Po ukończeniu etapu zaktualizuj tę sekcję.
 - `db/init/` – SQL uruchamiany przez Postgresa tylko przy pustej bazie
 - `n8n/workflow/` – workflow wyeksportowane z n8n (JSON)
 - `scripts/serp-api/` – skrypty Pythona pobierające oferty
+- `.github/workflows/` – CI w GitHub Actions: `python.yml` (ruff, smoke test) i `types.yml` (mypy); opis w `docs/ci.md`
 
 ## Dokumentacja
 
@@ -64,6 +65,7 @@ Po ukończeniu etapu zaktualizuj tę sekcję.
 
 - Po zmianie `docker-compose.yaml`: `docker compose --env-file .env.example config --quiet`
 - Po zmianie workflow: `jq empty n8n/workflow/*.json`
+- Po zmianie kodu Pythona: te same kroki co w CI (`ruff check .`, `ruff format --check .`, `mypy scripts/serp-api`, `mypy .claude/hooks`) z `scripts/serp-api/.venv`; szczegóły w `docs/ci.md`. Nowy katalog z Pythonem dopisz do kroku mypy w `.github/workflows/types.yml`.
 
 ## Git
 
